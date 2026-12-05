@@ -16,7 +16,7 @@
 | 1 | Hoàng Thị Anh Thư | 2451160830 | 66HTTT1 | Nhóm trưởng (PM) | Quản lý kho lưu trữ GitHub, lập Project Charter, biên bản họp, điều phối tiến độ và tổng hợp báo cáo | 100% | yuukiyui2211@gmail.com |
 | 2 | Vũ Thị Anh | 2451160748 | 66HTTT1 | Thành viên (BA) | Lập Scope Statement, phân tích yêu cầu chức năng/phi chức năng và thiết kế wireframe minh họa | 100% | [Điền email] |
 | 3 | Nguyễn Quang Huy | 2451160790 | 66HTTT1 | Thành viên (Planner) | Xây dựng WBS, biểu đồ Gantt, kế hoạch nhân lực (RACI) và ước lượng chi phí dự án | 100% | [Điền email] |
-| 4 | Hoàng Lã Gia Huy | 2451160788 | 66HTTT1 | Thành viên (Risk & QA) | Lập Sổ đăng ký rủi ro (Risk Register), báo cáo tiến độ định kỳ và kế hoạch đảm bảo chất lượng (QA) | 100% | [giahuyc546@hmail.com] |
+| 4 | Hoàng Lã Gia Huy | 2451160788 | 66HTTT1 | Thành viên (Risk & QA) | Lập Sổ đăng ký rủi ro (Risk Register), báo cáo tiến độ định kỳ và kế hoạch đảm bảo chất lượng (QA) | 100% | [giahuyc546@gmail.com] |
 
 ---
 
