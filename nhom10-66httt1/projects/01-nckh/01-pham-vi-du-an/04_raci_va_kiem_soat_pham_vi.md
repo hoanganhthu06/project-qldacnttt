@@ -112,7 +112,7 @@ Dự án áp dụng kỷ luật phân tầng ưu tiên **MoSCoW** làm bộ lọ
 
 - **Kiểm tra định kỳ hàng tuần (`1.2.1` & `1.2.2`):** Hoàng Thị Anh Thư (PM) chủ trì họp nhóm, Hoàng Lã Gia Huy (Risk & QA) đối chiếu tiến độ các gói WBS đang mở với tiêu chí nghiệm thu của Từ điển WBS và cập nhật các nguy cơ trôi phạm vi vào Risk Register.
 - **Đối chiếu nghiệp vụ & kế hoạch:** Vũ Thị Anh (BA) đối chiếu mọi yêu cầu phát sinh với Scope Statement/SRS; Nguyễn Quang Huy (Planner/Dev) đánh giá tác động lên WBS, biểu đồ Gantt, ước lượng chi phí và tính khả thi kỹ thuật.
-- **Kiểm soát trên kho GitHub (`nhom10-66httt1`):** Hoàng Thị Anh Thư kiểm soát cấu trúc thư mục và nhánh `nhom10-66httt1`; mọi commit/tài liệu cập nhật phải gắn đúng mã nhiệm vụ hoặc mã CR đã được duyệt.
+- **Kiểm soát trên kho GitHub (`nhom10-66httt1`):** Hoàng Thị Anh Thư kiểm soát cấu trúc thư mục và nhánh `nhom10-66httt1`; mọi commit/tài liệu cập nhật phải gắn đúng mã nhiệm vụ hoặc mã CR đã duyệt.
 
 ---
 
