@@ -4,7 +4,7 @@
 - **Nhóm thực hiện:** `nhom10-66httt1`
 - **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (`66HTTT1`)
 - **Giảng viên hướng dẫn:** Đỗ Oanh Cường
-- **Người biên soạn:** Vũ Thị Anh (Thành viên — BA)
+- **Người biên soạn:** Vũ Thị Ánh (Thành viên — BA)
 - **Tài liệu liên quan:** `03_wbs_phan_ra_cong_viec.md`, `04_raci_va_kiem_soat_pham_vi.md`
 
 ---
@@ -104,7 +104,7 @@ Dự án được lập kế hoạch và thực hiện dựa trên các giả đ
 - Mọi tính năng bổ sung ngoài mục 3.1 nếu phát sinh quá nửa sau thời gian thực hiện sẽ bị từ chối hoặc chuyển sang mục "Hướng phát triển" để đảm bảo đúng hạn nộp bài.
 
 ### 5.2. Ràng buộc về Nhân lực (Resource Constraints)
-- Đội ngũ thực hiện gồm **4 sinh viên lớp `66HTTT1`** (Hoàng Thị Anh Thư, Vũ Thị Anh, Nguyễn Quang Huy, Hoàng Lã Gia Huy), đồng thời phải tham gia học tập các học phần khác song song trong học kỳ.
+- Đội ngũ thực hiện gồm **4 sinh viên lớp `66HTTT1`** (Hoàng Thị Anh Thư, Vũ Thị Ánh, Nguyễn Quang Huy, Hoàng Lã Gia Huy), đồng thời phải tham gia học tập các học phần khác song song trong học kỳ.
 - Các thành viên phải kiêm nhiệm nhiều vai trò (BA, Planner, Dev, QA/Risk), nên quy mô kỹ thuật của prototype phải giữ ở mức tinh gọn, khả thi với năng lực hiện tại của nhóm.
 
 ### 5.3. Ràng buộc về Công nghệ & Hạ tầng (Technology & Budget Constraints)
