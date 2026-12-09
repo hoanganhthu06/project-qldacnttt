@@ -66,17 +66,21 @@ Cách tính mẫu: 7 tuần x 10 giờ x 0.75 = 52,5, làm tròn 52 giờ.
 
 | Hạng mục | Hiện có | Giới hạn | Miễn phí hay trả phí | Phương án dự phòng |
 | :-- | :-- | :-- | :-- | :-- |
-| Máy cá nhân (4 thành viên) | [cấu hình thấp nhất nhóm: CPU, RAM, GPU nếu có] | [ ] | Đã có | [ ] |
-| Cloud/hosting/CSDL | [Colab/Kaggle/VPS/hosting] | [giờ GPU, GB] | [ ] | [ ] |
-| Công cụ quản lý và mã nguồn | GitHub, GitHub Projects, [VS Code...] | 4 tài khoản | Miễn phí | |
-| Thư viện, framework, API | [ ] | [ ] | [ ] | [ ] |
-| Dữ liệu | [nguồn, hợp pháp hay tự thu thập] | [GB, số bản ghi] | [ ] | [ ] |
+| Máy cá nhân (4 thành viên) | Laptop Windows 10/11, tối thiểu Core i5, RAM 8 GB, không có GPU rời | Không huấn luyện được mô hình lớn; đủ để lập trình web và chạy thử | Đã có sẵn | Chạy demo trên máy của thành viên có cấu hình cao nhất |
+| Cloud/hosting/CSDL | Hosting miễn phí (Render/Vercel) cho bản demo; CSDL MySQL chạy cục bộ | Gói miễn phí giới hạn khoảng 512 MB RAM, dịch vụ tự ngủ khi không có truy cập | Miễn phí | Chạy cục bộ bằng XAMPP hoặc Docker khi bảo vệ |
+| Công cụ quản lý và mã nguồn | GitHub, GitHub Projects, VS Code, Figma (gói miễn phí), Google Drive | 4 tài khoản GitHub; Figma miễn phí tối đa 3 tệp thiết kế | Miễn phí | Vẽ wireframe bằng draw.io nếu hết hạn mức Figma |
+| Thư viện, framework, API | React (Vite) và Bootstrap 5 cho giao diện, Node.js/Express cho backend, MySQL | Chỉ dùng thư viện mã nguồn mở; chưa dùng API trả phí | Miễn phí | Thay bằng thư viện tương đương nếu gặp lỗi tương thích |
+| Dữ liệu | Khảo sát bằng Google Forms (khoảng 50–100 phiếu) và dữ liệu mẫu tự tạo | Dưới 100 MB; không có dữ liệu cá nhân nhạy cảm | Miễn phí | Dùng dữ liệu mẫu tự sinh nếu không đủ số phiếu khảo sát |
 
 ## 6. Ngân sách sơ bộ
 
+Đây là số tạm tính. Tổng giờ công (E) sẽ được cập nhật theo bảng PERT ở tệp 02.
+
 | Khoản mục | Cơ sở tính | Thành tiền (VNĐ) |
 | :-- | :-- | :-: |
-| Chi phí trực tiếp (hosting, API, tên miền, in ấn...) | [ ] | [ ] |
-| Nhân công quy đổi (giả định theo vai trò) | [số giờ x đơn giá giả định] | [ ] |
-| Dự phòng rủi ro ([10–20]% tổng E) | Lấy từ tệp 02 | [ ] |
-| **Tổng** | | [ ] |
+| Chi phí trực tiếp | In báo cáo 4 bản x 50.000 VNĐ; hosting, tên miền, API dùng gói miễn phí | 200.000 |
+| Nhân công quy đổi (giả định) | 120 giờ công x 50.000 VNĐ/giờ (đơn giá trung bình giả định theo vai trò PM, BA, Dev, QA) | 6.000.000 |
+| Dự phòng rủi ro (15%) | 15% x chi phí nhân công quy đổi | 900.000 |
+| **Tổng** | | **7.100.000** |
+
+Lưu ý: chi phí nhân công quy đổi chỉ là giả định để thực hành lập dự toán, không phải tiền chi thật. Chi phí thật của nhóm chỉ gồm khoản in ấn.
