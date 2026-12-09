@@ -28,9 +28,9 @@ Thang điểm tự đánh giá: 1 = mới biết, 2 = làm được có hướng
 
 | Thành viên | Thu thập và xử lý dữ liệu | Thiết kế hệ thống/CSDL | Backend | Frontend | Kiểm thử | Viết báo cáo/thuyết trình | Quản lý dự án |
 | :-- | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| Hoàng Thị Anh Thư | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Vũ Thị Ánh | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Hoàng Lã Gia Huy | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
+| Hoàng Thị Anh Thư | 4 | 3 | 2 | 2 | 3 | 3 | 4 |
+| Vũ Thị Ánh | 4 | 3 | 2 | 2 | 3 | 4 | 4 |
+| Hoàng Lã Gia Huy | 4 | 2 | 3 | 2 | 3 | 3 | 2 |
 | Nguyễn Quang Huy | 3 | 3 | 4 | 4 | 3 | 2 | 2 |
 
 Nhận xét ngắn: kỹ năng nào cả nhóm còn yếu (điểm tối đa dưới 3), kỹ năng nào chỉ một người có điểm từ 3 trở lên (nguy cơ Single Point of Failure). Phần phân tích chi tiết nằm ở tệp 03.
