@@ -112,7 +112,7 @@ Dự án áp dụng kỷ luật phân tầng ưu tiên **MoSCoW** làm bộ lọ
 
 - **Kiểm tra định kỳ hàng tuần (`1.2.1` & `1.2.2`):** Hoàng Thị Anh Thư (PM) chủ trì họp nhóm, Hoàng Lã Gia Huy (Risk & QA) đối chiếu tiến độ các gói WBS đang mở với tiêu chí nghiệm thu của Từ điển WBS và cập nhật các nguy cơ trôi phạm vi vào Risk Register.
 - **Đối chiếu nghiệp vụ & kế hoạch:** Vũ Thị Anh (BA) đối chiếu mọi yêu cầu phát sinh với Scope Statement/SRS; Nguyễn Quang Huy (Planner/Dev) đánh giá tác động lên WBS, biểu đồ Gantt, ước lượng chi phí và tính khả thi kỹ thuật.
-- **Kiểm soát trên kho GitHub (`nhom10-66httt1`):** Hoàng Thị Anh Thư kiểm soát cấu trúc thư mục và nhánh `nhom10-66httt1`; mọi commit/tài liệu cập nhật phải gắn đúng mã nhiệm vụ hoặc mã CR đã được duyệt.
+- **Kiểm soát trên kho GitHub (`nhom10-66httt1`):** Hoàng Thị Anh Thư kiểm soát cấu trúc thư mục và nhánh `nhom10-66httt1`; mọi commit/tài liệu cập nhật phải gắn đúng mã nhiệm vụ hoặc mã CR đã duyệt.
 
 ---
 
@@ -156,7 +156,7 @@ Dự án áp dụng kỷ luật phân tầng ưu tiên **MoSCoW** làm bộ lọ
 | :--- | :--- | :--- | :--- | :--- |
 | **Thấp** | Tinh chỉnh nhỏ trong phạm vi 1–2 gói WBS hiện có; không thay đổi 6 tính năng Must-Have. | Không làm trễ mốc bàn giao tuần ($\le$ 0.5 ngày công). | Dùng phần dự phòng nội bộ của 1 thành viên. | Không đổi cấu trúc bảng CSDL cốt lõi, không phát sinh rủi ro QA mới. |
 | **Trung bình** | Điều chỉnh giao diện/luồng xử lý ở 2–3 gói WBS; không phá vỡ đường cơ sở V1.0. | Trễ cục bộ 1–2 ngày công, bù được bằng sắp xếp lại thứ tự task trên Gantt. | Cần điều phối lại công việc giữa 2 thành viên. | Có thể bổ sung 1–2 trường dữ liệu hoặc chỉnh sửa tham số/prompt AI mức vừa. |
-| **Cao** | Thêm/bớt hạng mục chức năng mới, thay đổi mục tiêu hoặc ranh giới V1.0. | Làm trễ mốc tích hợp (`4.3.1`) hoặc hạn nộp báo cáo (`> 2` ngày công). | Vượt quá quỹ thời gian/chi phí ước lượng của nhóm. | Đổi schema CSDL diện rộng, đổi dịch vụ AI ngoài hoặc tăng rủi ro lỗi hệ thống. |
+| **Cao** | Thêm/bớt hạng mục chức năng mới, thay đổi mục tiêu hoặc ranh giới V1.0. | Làm trễ mốc tích hợp (`4.3.1`) hoặc hạn nộp báo cáo (`> 2` ngày công). | Vượt quá quỹ thời gian/chi phí ước lượng của nhóm. | Đổi schema CSDL diện rộng, đổi dịch vụ AI ngoài hoặc tăng rủi ro lỗi hệ thống |
 
 - **Bước 4 – Xem xét và Phê duyệt (Review & Approval):**
   Thẩm quyền phê duyệt được phân cấp rõ ràng theo mức độ tác động:
