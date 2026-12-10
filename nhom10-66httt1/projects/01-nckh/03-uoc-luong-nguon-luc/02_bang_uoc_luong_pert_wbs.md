@@ -9,7 +9,6 @@
   - `02_tuyen_bo_pham_vi.md` (In-Scope V1.0 MVP & Out-of-Scope)
   - `03_wbs_phan_ra_cong_viec.md` (18 gói công việc WBS Cấp 3 từ `1.1.1` $\rightarrow$ `6.2.1`)
   - `04_raci_va_kiem_soat_pham_vi.md` (Ma trận RACI phân công 4 thành viên)
-
 ---
 
 ## 1. Quy Ước Và Công Thức Áp Dụng
