@@ -1,6 +1,6 @@
 # CƠ CẤU VÀ NĂNG LỰC NGUỒN LỰC
 
-- **Đề tài NCKH:** [TÊN ĐỀ TÀI]
+- **Đề tài NCKH:** Xây dựng ứng dụng hỗ trợ lập kế hoạch học tập cá nhân hóa cho sinh viên bằng AI
 - **Nhóm:** nhom10-66httt1
 - **Người biên soạn:** Nguyễn Quang Huy
 
@@ -28,8 +28,8 @@ Thang điểm tự đánh giá: 1 = mới biết, 2 = làm được có hướng
 
 | Thành viên | Thu thập và xử lý dữ liệu | Thiết kế hệ thống/CSDL | Backend | Frontend | Kiểm thử | Viết báo cáo/thuyết trình | Quản lý dự án |
 | :-- | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| Hoàng Thị Anh Thư | 4 | 3 | 2 | 2 | 3 | 3 | 4 |
-| Vũ Thị Ánh | 4 | 3 | 2 | 2 | 3 | 4 | 4 |
+| Hoàng Thị Anh Thư | 4 | 3 | 3 | 3 | 3 | 3 | 4 |
+| Vũ Thị Ánh | 4 | 3 | 3 | 3 | 3 | 4 | 4 |
 | Hoàng Lã Gia Huy | 4 | 2 | 3 | 2 | 3 | 3 | 2 |
 | Nguyễn Quang Huy | 3 | 3 | 4 | 4 | 3 | 2 | 2 |
 
