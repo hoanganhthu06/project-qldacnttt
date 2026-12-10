@@ -1,6 +1,6 @@
 # CẤU TRÚC PHÂN RÃ CÔNG VIỆC (WBS)
 
-- **Đề tài NCKH:** [XÂY DỰNG ỨNG DỤNG HỖ TRỢ LẬP KẾ HOẠCH HỌC TẬP CÁ NHÂN HOÁ CHO SINH VIÊN BẰNG AI]
+- **Đề tài NCKH:** XÂY DỰNG ỨNG DỤNG HỖ TRỢ LẬP KẾ HOẠCH HỌC TẬP CÁ NHÂN HOÁ CHO SINH VIÊN BẰNG AI
 - **Nhóm:** nhom10-66httt1
 - **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin
 - **Người biên soạn:** [Nguyễn Quang Huy]
