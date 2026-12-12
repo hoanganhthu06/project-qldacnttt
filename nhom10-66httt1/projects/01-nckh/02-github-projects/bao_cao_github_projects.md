@@ -19,29 +19,31 @@ Chuyển các gói công việc WBS Cấp 3 của đề tài thành Issue trên 
 
 ## 3. Bảng ánh xạ WBS sang GitHub Issues
 
+## 3. Bảng ánh xạ WBS sang GitHub Issues
+
 | Mã WBS | Gói công việc | Issue | Assignee | Status |
 | :-- | :-- | :-: | :-- | :-- |
-| 1.1.1 | Thống nhất đề tài và phạm vi | #[ ] | Hoàng Thị Anh Thư | Todo |
-| 1.1.2 | Lập kế hoạch tiến độ và phân công | #[ ] | Hoàng Thị Anh Thư | Todo |
-| 1.2.1 | Họp nhóm và biên bản | #[ ] | Hoàng Thị Anh Thư | Todo |
-| 1.2.2 | Báo cáo tiến độ và kiểm soát thay đổi | #[ ] | Hoàng Thị Anh Thư | Todo |
-| 2.1.1 | Tổng quan tài liệu | #[ ] | Vũ Thị Ánh | Todo |
-| 2.1.2 | Khảo sát giải pháp tương tự | #[ ] | Vũ Thị Ánh | Todo |
-| 2.2.1 | Thu thập yêu cầu người dùng | #[ ] | Vũ Thị Ánh | Todo |
-| 2.2.2 | Đặc tả yêu cầu | #[ ] | Vũ Thị Ánh | Todo |
-| 3.1.1 | Thiết kế kiến trúc tổng thể | #[ ] | Nguyễn Quang Huy | Todo |
-| 3.1.2 | Thiết kế cơ sở dữ liệu | #[ ] | Nguyễn Quang Huy | Todo |
-| 3.2.1 | Thiết kế giao diện | #[ ] | Vũ Thị Ánh | Todo |
-| 4.1.1 | Xây dựng API và nghiệp vụ | #[ ] | Nguyễn Quang Huy | Todo |
-| 4.2.1 | Xây dựng giao diện | #[ ] | Nguyễn Quang Huy | Todo |
-| 4.3.1 | Tích hợp và triển khai demo | #[ ] | Hoàng Lã Gia Huy | Todo |
-| 5.1.1 | Kiểm thử | #[ ] | Hoàng Lã Gia Huy | Todo |
-| 5.2.1 | Phân tích kết quả và hoàn thiện | #[ ] | Hoàng Lã Gia Huy | Todo |
-| 6.1.1 | Viết báo cáo tổng kết | #[ ] | Hoàng Thị Anh Thư | Todo |
-| 6.2.1 | Chuẩn bị slide và thuyết trình | #[ ] | Hoàng Thị Anh Thư | Todo |
+| 1.1.1 | Thống nhất đề tài và phạm vi | #8 | Hoàng Thị Anh Thư | Done |
+| 1.1.2 | Lập kế hoạch tiến độ và phân công | #9 | Hoàng Thị Anh Thư | Done |
+| 1.2.1 | Họp nhóm và biên bản | #10 | Hoàng Thị Anh Thư | Done |
+| 1.2.2 | Báo cáo tiến độ và kiểm soát thay đổi | #11 | Hoàng Thị Anh Thư | Done |
+| 2.1.1 | Tổng quan tài liệu | #12 | Vũ Thị Ánh | Done |
+| 2.1.2 | Khảo sát giải pháp tương tự | #13 | Vũ Thị Ánh | Done |
+| 2.2.1 | Thu thập yêu cầu người dùng | #14 | Vũ Thị Ánh | Done |
+| 2.2.2 | Đặc tả yêu cầu | #15 | Vũ Thị Ánh | In Review |
+| 3.1.1 | Thiết kế kiến trúc tổng thể | #16 | Nguyễn Quang Huy | In Review |
+| 3.1.2 | Thiết kế cơ sở dữ liệu | #17 | Nguyễn Quang Huy | In Progress |
+| 3.2.1 | Thiết kế giao diện | #18 | Vũ Thị Ánh | In Progress |
+| 4.1.1 | Xây dựng API và nghiệp vụ | #1 | Nguyễn Quang Huy | Todo |
+| 4.2.1 | Xây dựng giao diện | #2 | Nguyễn Quang Huy | Todo |
+| 4.3.1 | Tích hợp và triển khai demo | #3 | Hoàng Lã Gia Huy | Todo |
+| 5.1.1 | Kiểm thử | #4 | Hoàng Lã Gia Huy | Todo |
+| 5.2.1 | Phân tích kết quả và hoàn thiện | #5 | Hoàng Lã Gia Huy | Todo |
+| 6.1.1 | Viết báo cáo tổng kết | #6 | Hoàng Thị Anh Thư | Done |
+| 6.2.1 | Chuẩn bị slide và thuyết trình | #7 | Hoàng Thị Anh Thư | Backlog |
 
 ## 4. Minh chứng
 
 - Giao diện Board: ![alt text](image.png)
-- Giao diện Table (nhóm theo Assignees): [dán link/ảnh]
-- Giao diện Roadmap: [dán link/ảnh]
+- Giao diện Table (nhóm theo Assignees): [![alt text](image-1.png)]
+- Giao diện Roadmap: [![alt text](image-2.png)]
