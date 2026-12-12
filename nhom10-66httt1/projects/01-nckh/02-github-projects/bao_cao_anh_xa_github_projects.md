@@ -1,4 +1,3 @@
-
 # BÁO CÁO: ÁNH XẠ PHẠM VI DỰ ÁN NCKH VÀO GITHUB PROJECTS (TH2)
 
 - **Đề tài NCKH:** Xây dựng ứng dụng hỗ trợ lập kế hoạch học tập cá nhân hóa cho sinh viên bằng AI
@@ -6,11 +5,9 @@
 - **Link GitHub Project:** [quản lý nhiệm vụ - nhóm 10](https://github.com/users/hoanganhthu06/projects/7)
 
 ## 1. Mục tiêu
-
 Chuyển các gói công việc WBS Cấp 3 của đề tài thành Issue trên GitHub Projects, gán người phụ trách và trạng thái để cả nhóm theo dõi tiến độ trên cùng một bảng.
 
 ## 2. Các bước thực hiện
-
 1. **Bật Issues** cho kho Fork của nhóm (Settings, mục Features).
 2. **Tạo Project** mới, liên kết với kho Fork và mời 3 thành viên còn lại vào Project.
 3. **Cấu hình trường:** Status (Todo, In progress, In review, Done), Assignees, Start date, Target date, Estimate.
@@ -18,9 +15,6 @@ Chuyển các gói công việc WBS Cấp 3 của đề tài thành Issue trên 
 5. **Tạo các View:** Board (nhóm theo Status), Table (nhóm theo Assignees), Roadmap (theo Start/Target date).
 
 ## 3. Bảng ánh xạ WBS sang GitHub Issues
-
-## 3. Bảng ánh xạ WBS sang GitHub Issues
-
 | Mã WBS | Gói công việc | Issue | Assignee | Status |
 | :-- | :-- | :-: | :-- | :-- |
 | 1.1.1 | Thống nhất đề tài và phạm vi | #8 | Hoàng Thị Anh Thư | Done |
@@ -43,7 +37,6 @@ Chuyển các gói công việc WBS Cấp 3 của đề tài thành Issue trên 
 | 6.2.1 | Chuẩn bị slide và thuyết trình | #7 | Hoàng Thị Anh Thư | Backlog |
 
 ## 4. Minh chứng
-
 - Giao diện Board: ![alt text](image.png)
 - Giao diện Table (nhóm theo Assignees): [![alt text](image-1.png)]
 - Giao diện Roadmap: [![alt text](image-2.png)]
