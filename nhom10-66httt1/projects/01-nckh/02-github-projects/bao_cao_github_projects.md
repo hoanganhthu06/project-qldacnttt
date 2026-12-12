@@ -1,9 +1,9 @@
 
 # BÁO CÁO: ÁNH XẠ PHẠM VI DỰ ÁN NCKH VÀO GITHUB PROJECTS (TH2)
 
-- **Đề tài NCKH:** [TÊN ĐỀ TÀI]
+- **Đề tài NCKH:** Xây dựng ứng dụng hỗ trợ lập kế hoạch học tập cá nhân hóa cho sinh viên bằng AI
 - **Nhóm:** nhom10-66httt1
-- **Link GitHub Project:** [dán link Project của nhóm]
+- **Link GitHub Project:** [quản lý nhiệm vụ - nhóm 10](https://github.com/users/hoanganhthu06/projects/7)
 
 ## 1. Mục tiêu
 
