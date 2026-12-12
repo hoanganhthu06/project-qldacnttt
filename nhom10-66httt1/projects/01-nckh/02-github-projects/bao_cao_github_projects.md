@@ -42,6 +42,6 @@ Chuyển các gói công việc WBS Cấp 3 của đề tài thành Issue trên 
 
 ## 4. Minh chứng
 
-- Giao diện Board: [dán link/ảnh]
+- Giao diện Board: ![alt text](image.png)
 - Giao diện Table (nhóm theo Assignees): [dán link/ảnh]
 - Giao diện Roadmap: [dán link/ảnh]
