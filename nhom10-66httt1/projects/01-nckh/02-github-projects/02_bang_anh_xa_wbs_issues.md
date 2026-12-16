@@ -55,25 +55,42 @@
 6. **Liên kết Commit & Vòng đời Issue:** Commit trên nhánh `nhom10-66httt1` kèm `[task02]` và `Refs #<id>` (hoặc `Closes #<id>` khi hoàn tất); chỉ chuyển trạng thái sang `Done` sau khi thành viên giữ vai trò `A`/QA kiểm duyệt đạt Acceptance Criteria.
 7. **Bảo vệ ranh giới phạm vi:** Không tạo Issue thực thi cho các hạng mục thuộc danh sách `Out-of-Scope` ở Task 01; mọi phát sinh ngoài phạm vi phải đi qua quy trình Change Request (`CR`).
 
-## 4. Đối chiếu trạng thái theo báo cáo nhóm
+## 4. Đối chiếu trạng thái và thống kê theo Milestone
 
-| Status | Số Issue | Mã Issue |
-|---|---:|---|
-| Done | 8 | #6, #8, #9, #10, #11, #12, #13, #14 |
-| In Review | 2 | #15, #16 |
-| In Progress | 2 | #17, #18 |
-| Todo | 5 | #1, #2, #3, #4, #5 |
-| Backlog | 1 | #7 |
+### 4.1. Thống kê trạng thái giữa `View 1` (Board) và `View 2` (Table)
 
-Theo báo cáo nhóm, tổng cộng có 18 Issue: Done 8; In Review 2; In Progress 2; Todo 5; Backlog 1. Khi cấu hình Project theo yêu cầu Task 02, cần thống nhất `Backlog` với workflow chuẩn `Todo → In Progress → In Review → Done`.
+| Status | Số Issue (`Board`) | Số Issue (`Table`) | Mã Issue | Ghi chú xử lý đồng bộ |
+|---|---:|---:|---|---|
+| `Done` | 8 | 7 | `#8`–`#14` *(Board có thêm `#6`)* | `#8`–`#14` đã hoàn tất; cần kiểm tra lại `#6` (`6.1.1`) |
+| `In Review` | 2 | 2 | `#15`, `#16` | Đang rà soát đặc tả SRS & kiến trúc tổng thể |
+| `In Progress` | 2 | 2 | `#17`, `#18` | Đang thực hiện thiết kế CSDL & Wireframe |
+| `Todo` | 5 | 6 | `#1`–`#5` *(Table có thêm `#6`)* | Chờ đến lượt theo phụ thuộc sau GĐ3 |
+| `Backlog` | 1 | 1 | `#7` | Chuyển `#7` sang `Todo` để chuẩn hóa 4 cột workflow |
+| **Tổng** | **18** | **18** | **`#1`–`#18`** | **Đủ 18/18 gói WBS Cấp 3** |
+
+**Lưu ý trước khi chốt nộp:**
+1. Chuẩn hóa cột `Backlog` của `#7` (`6.2.1`) về `Todo` theo workflow 4 trạng thái `Todo → In Progress → In Review → Done` tại `01_cau_hinh_github_project.md`.
+2. Đồng bộ trạng thái của `#6` (`6.1.1 – Viết báo cáo tổng kết`) về `Todo` (khớp với phụ thuộc `#5`) và cập nhật lại ảnh chụp `View 1` / `View 2` cho đồng nhất.
+
+### 4.2. Thống kê theo 6 Milestones & Tổng Estimate
+
+| Milestone (WBS Cấp 2) | Số Issue | Danh sách Issue | Tổng `Estimate` | Tỷ trọng |
+|---|---:|---|---:|---:|
+| GĐ1 – Quản lý dự án | 4 | `#8`, `#9`, `#10`, `#11` | `24.0h` | `17.5%` |
+| GĐ2 – Nghiên cứu & phân tích yêu cầu | 4 | `#12`, `#13`, `#14`, `#15` | `25.0h` | `18.2%` |
+| GĐ3 – Thiết kế | 3 | `#16`, `#17`, `#18` | `19.0h` | `13.9%` |
+| GĐ4 – Xây dựng prototype | 3 | `#1`, `#2`, `#3` | `37.0h` | `27.0%` |
+| GĐ5 – Kiểm thử & đánh giá | 2 | `#4`, `#5` | `16.0h` | `11.7%` |
+| GĐ6 – Báo cáo & bàn giao | 2 | `#6`, `#7` | `16.0h` | `11.7%` |
+| **Tổng toàn dự án** | **18** | **`#1`–`#18`** | **`137.0h`** | **`100.0%`** |
 
 ## 5. Kiểm tra hoàn thiện
 
-- [ ] Đủ 18/18 mã WBS cấp 3, không thiếu hoặc trùng.
-- [ ] Link từng Issue mở đúng Issue trong kho Fork.
-- [ ] Assignee trên GitHub khớp người R trong RACI.
-- [ ] Đã gán Milestone cho toàn bộ Issue.
-- [ ] Đã điền Estimate, Start Date, Target Date.
-- [ ] Đã xác minh các quan hệ Depends on với kế hoạch thực tế.
-- [ ] Mỗi Issue có Deliverable và tối thiểu hai Acceptance Criteria.
-- [ ] Status trong bảng khớp với GitHub Project tại thời điểm nộp.
+- [x] Đủ `18/18` mã WBS Cấp 3 (`1.1.1` $\rightarrow$ `6.2.1`), không thiếu hoặc trùng.
+- [x] Gắn đúng đường dẫn từng Issue (`#1`–`#18`) trong kho Fork `hoanganhthu06/project-qldacnttt`.
+- [x] Đã gán đủ `6 Milestones` theo WBS Cấp 2 cho toàn bộ 18 Issues.
+- [x] Đã điền đủ `Estimate` (`137.0h` khớp Task 03), `Start Date` và `Target Date` theo `View 3` (Roadmap).
+- [x] Đã xác minh quan hệ phụ thuộc (`Depends on #id`) logic theo trình tự WBS.
+- [ ] Đồng bộ `Assignees` trên GitHub Project cho `#17` (`HuyNguyen282`) và `#18` (`vungocanhs0701-debug`) khớp RACI và bổ sung cột `Estimate` hiển thị trên `View 2` (Table).
+- [ ] Kiểm tra mô tả của từng Issue trên GitHub đảm bảo có đủ `Deliverable` và tối thiểu 02 `Acceptance Criteria`.
+- [ ] Thống nhất trạng thái `#6` và chuyển `#7` từ `Backlog` sang `Todo` trên GitHub Project trước thời điểm nộp.
