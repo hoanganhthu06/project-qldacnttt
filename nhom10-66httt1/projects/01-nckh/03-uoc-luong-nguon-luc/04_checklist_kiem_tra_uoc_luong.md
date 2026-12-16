@@ -26,7 +26,7 @@
 | **Tổng cộng** | **15 tiêu chí (`C01–C15`)** | **15 / 15** | **Đạt yêu cầu** | Số liệu toán học liên tệp (`01`–`03`) khớp 100%, không có lỗi tính toán. |
 
 ### 1.2. Các chỉ số định lượng đã kiểm chứng độc lập
-- **Độ bao phủ WBS & Tổng hợp PERT:** `18 / 18` gói WBS Cấp 3 (`1.1.1` $\rightarrow$ `6.2.1`), tổng `O = 88 giờ`, `M = 131 giờ`, `P = 210 giờ`, tổng giờ công kỳ vọng **`E = 137.0 giờ`**, độ lệch chuẩn tổng hợp dự án $\sigma_{\text{dự án}} = \sqrt{31.67} \approx \mathbf{5.63\text{ giờ}}$.
+- **Độ bao phủ WBS & Tổng hợp PERT:** `18 / 18` gói WBS Cấp 3 (`1.1.1` $\rightarrow$ `6.2.1`), tổng `O = 89 giờ`, `M = 122 giờ`, `P = 245 giờ`, tổng giờ công kỳ vọng **`E = 137.00 giờ`**, độ lệch chuẩn tổng hợp dự án $\sigma_{\text{dự án}} = \sqrt{43.50} \approx \mathbf{6.60\text{ giờ}}$.
 - **Quỹ giờ khả dụng vs. Nhu cầu có dự phòng:** Quỹ khả dụng toàn nhóm trong 7 tuần = **`165 giờ`** (`Available Hours`). Nỗ lực cơ sở **`137.0 giờ`** (`83.0%` công suất) + quỹ dự phòng rủi ro 15% (**`20.6 giờ`**) = **`157.6 giờ`** $\le$ `165 giờ` (còn dư địa `7.4 giờ`).
 - **Hiệu quả cân bằng tải (`Utilization %`):**
   - *Trước điều chỉnh:* `46.4%` (Anh Thư) – `84.5%` (Vũ Ánh) – `91.4%` (Gia Huy) – **`106.7%` (Quang Huy, quá tải `+3.5h`)**; chênh lệch Max–Min = **`60.3%`**.
@@ -73,11 +73,11 @@
 
 - [x] **C05.** Mọi gói công việc WBS Cấp 3 đều áp dụng ước lượng 3 điểm PERT thỏa mãn `O <= M <= P` và tính chính xác `E = (O + 4M + P) / 6`, `sigma = (P - O) / 6`.
   - **Vị trí đối chiếu:** `02_bang_uoc_luong_pert_wbs.md` (Mục 1.1, Mục 2 & Mục 3.1).
-  - **Minh chứng thực tế:** Kiểm chứng toán học độc lập toàn bộ **18 / 18 hàng** cho thấy **100% thỏa điều kiện `O <= M <= P`**, mọi giá trị `E` (`137.0h`) và `sigma` (làm tròn 2 chữ số thập phân) khớp tuyệt đối công thức; tổng cộng từng Milestone (`24.0 + 25.0 + 19.0 + 37.0 + 16.0 + 16.0 = 137.0h`) và $\sigma_{\text{dự án}} = \sqrt{\sum \sigma_i^2} = \sqrt{31.67} \approx 5.63\text{h}$ hoàn toàn chính xác.
+  - **Minh chứng thực tế:** Kiểm chứng toán học độc lập toàn bộ **18 / 18 hàng** cho thấy **100% thỏa điều kiện `0 < O < M < P` và lệch phải (`P - M > M - O`)**, mọi giá trị `E` (`137.00h`), `sigma` và phương sai `V = sigma^2` khớp tuyệt đối công thức; tổng cộng từng Milestone (`24.00 + 25.00 + 19.00 + 37.00 + 16.00 + 16.00 = 137.00h`) và $\sigma_{\text{dự án}} = \sqrt{\sum V_i} = \sqrt{43.50} \approx 6.60\text{h}$ hoàn toàn chính xác.
 
 - [x] **C06.** Các gói công việc có độ bất định cao (`sigma` lớn hoặc chênh lệch `P - O` lớn) đã được đánh dấu cảnh báo rủi ro tiến độ.
   - **Vị trí đối chiếu:** `02_bang_uoc_luong_pert_wbs.md` (Mục 1.2 & cột Cơ sở ước lượng tại Mục 2).
-  - **Minh chứng thực tế:** Đặt ngưỡng cảnh báo `sigma >= 1.67h` (`P - O >= 10h`) và gắn nhãn **[Cảnh báo rủi ro tiến độ]** cho đúng **05 gói** có biên độ bất định lớn nhất: `4.1.1` (`P-O = 16h`, `sigma = 2.67h`), `4.2.1` (`P-O = 16h`, `sigma = 2.67h`), `5.2.1` (`P-O = 12h`, `sigma = 2.00h`), `4.3.1` (`P-O = 10h`, `sigma = 1.67h`) và `6.1.1` (`P-O = 10h`, `sigma = 1.67h`).
+  - **Minh chứng thực tế:** Đánh dấu mức **Cao** ($\sigma \ge 2.00\text{h}$, $P - O \ge 12\text{h}$) cho **03 gói**: `4.1.1` (`P-O = 16h`, `sigma = 2.67h`), `4.2.1` (`P-O = 16h`, `sigma = 2.67h`), `5.2.1` (`P-O = 12h`, `sigma = 2.00h`), và mức **Trung bình–Cao** ($\sigma = 1.67\text{h}$) cho **04 gói**: `2.1.1`, `4.3.1`, `5.1.1`, `6.1.1`, kèm bảng biện pháp giảm thiểu ở Mục 6 Tệp 02.
 
 - [x] **C07.** Có cột hoặc mục giải trình **Cơ sở ước lượng (Basis of Estimates)** rõ ràng (không điền số tròn cảm tính thiếu căn cứ).
   - **Vị trí đối chiếu:** `02_bang_uoc_luong_pert_wbs.md` (Mục 2 — cột `Cơ sở ước lượng (Basis of Estimates) & Cảnh báo`).
@@ -142,7 +142,7 @@
 
 ### 3.1. Xác nhận kiểm chứng số học liên tệp
 Quá trình rà soát độc lập bằng tính toán kiểm chứng trên toàn bộ 18 gói công việc giữa `01`, `02`, `03` xác nhận **0 lỗi sai số học**:
-- $\sum O = 88$, $\sum M = 131$, $\sum P = 210$, $\sum E = 137.0$ giờ; mọi hàng đều thỏa $E = (O + 4M + P)/6$ và $\sigma = (P - O)/6$.
+- $\sum O = 89$, $\sum M = 122$, $\sum P = 245$, $\sum E = 137.00$ giờ, $\sum V_i = 43.50$, $\sigma_{\text{tổng}} = \sqrt{43.50} \approx 6.60$ giờ; mọi hàng đều thỏa $E = (O + 4M + P)/6$, $\sigma = (P - O)/6$ và $V = \sigma^2$.
 - Tổng phân bổ giờ công trước điều chỉnh: Anh Thư `19.5h` + Vũ Ánh `35.5h` + Gia Huy `26.5h` + Quang Huy `55.5h` = `137.0h`.
 - Tổng phân bổ giờ công sau điều chỉnh: Anh Thư `34.5h` + Vũ Ánh `35.0h` + Gia Huy `24.0h` + Quang Huy `43.5h` = `137.0h`.
 - Tổng dự toán ngân sách (Tệp 02): `200.000` (in ấn) + `137.0 * 50.000` (`6.850.000`) + `15% * 6.850.000` (`1.027.500`) = **`8.077.500 VNĐ`**.
