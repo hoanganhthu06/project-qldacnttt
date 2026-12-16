@@ -1,13 +1,22 @@
 # 02. BẢNG ÁNH XẠ WBS – GITHUB ISSUES
 
-## 1. Thông tin
+## 1. Thông tin chung và định danh cộng tác
 
-- **Đề tài:** Xây dựng ứng dụng hỗ trợ lập kế hoạch học tập cá nhân hóa cho sinh viên bằng AI.
-- **Nhóm:** `nhom10-66httt1`.
-- **GitHub Project:** [Quản lý nhiệm vụ - Nhóm 10](https://github.com/users/hoanganhthu06/projects/7).
+- **Đề tài NCKH:** Xây dựng ứng dụng hỗ trợ lập kế hoạch học tập cá nhân hóa cho sinh viên bằng AI.
+- **Nhóm thực hiện:** `nhom10-66httt1` — **Lớp học phần:** `66HTTT1` (Quản Lý Dự Án Công Nghệ Thông Tin).
+- **Giảng viên hướng dẫn:** Đỗ Oanh Cường.
+- **Kho lưu trữ (Fork) & Nhánh nhóm:** [hoanganhthu06/project-qldacnttt](https://github.com/hoanganhthu06/project-qldacnttt) — nhánh `nhom10-66httt1`.
+- **GitHub Project:** [quản lý nhiệm vụ - nhóm 10](https://github.com/users/hoanganhthu06/projects/7) (gồm 3 khung nhìn: `View 1` Board, `View 2` Table, `View 3` Roadmap).
 - **Kho Issues:** [project-qldacnttt – Issues](https://github.com/hoanganhthu06/project-qldacnttt/issues).
 
-Bảng dưới đây giữ nguyên mã Issue, người phụ trách và trạng thái theo báo cáo chung nhóm cung cấp. Link Issue được tạo theo số Issue trong báo cáo; cần kiểm tra link thực tế nếu kho Fork hoặc số Issue đã thay đổi.
+### Bảng quy đổi thành viên và tài khoản GitHub
+
+| STT | Họ và tên | Vai trò (RACI) | Tài khoản GitHub | Trách nhiệm chính trên GitHub Projects |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | Hoàng Thị Anh Thư | Nhóm trưởng (PM) | `hoanganhthu06` | Quản lý Project/Board, duyệt mốc bàn giao (`A`), chủ trì GĐ1 & GĐ6 |
+| 2 | Vũ Thị Ánh | Thành viên (BA) | `vungocanhs0701-debug` | Biên soạn & đối chiếu bảng ánh xạ WBS–Issues, chủ trì GĐ2 & `3.2.1` |
+| 3 | Nguyễn Quang Huy | Thành viên (Planner/Dev) | `HuyNguyen282` | Thiết kế kiến trúc, CSDL, phát triển API/Frontend (`3.1`, `4.1`, `4.2`) |
+| 4 | Hoàng Lã Gia Huy | Thành viên (Risk & QA) | `GiaHuy912` | Giám sát rủi ro, tích hợp demo, kiểm thử QA (`1.2.2`, `4.3`, `5.1`, `5.2`) |
 
 ## 2. Ma trận truy vết 18 gói công việc
 
@@ -34,15 +43,15 @@ Bảng dưới đây giữ nguyên mã Issue, người phụ trách và trạng 
 
 > **Quan trọng:** Báo cáo nhóm chưa cung cấp Estimate, Start Date và Target Date của từng Issue. Các quan hệ Depends on ở bảng này là gợi ý trình tự logic để nhóm rà soát, không phải dữ liệu đã xác nhận từ WBS/RACI hoặc GitHub. Cần kiểm tra và cập nhật theo kế hoạch Task 01 và Issue thực tế.
 
-## 3. Quy tắc truy vết
+## 3. Quy tắc truy vết và đồng bộ GitHub Projects
 
-1. Mỗi gói công việc WBS cấp 3 tương ứng đúng một GitHub Issue.
-2. Tiêu đề Issue theo mẫu `[WBS-x.y.z] Tên gói công việc`.
-3. Issue Description phải có mô tả, Deliverable, phụ thuộc (nếu có) và ít nhất hai Acceptance Criteria dạng checklist.
-4. Assignee phải là thành viên giữ vai trò Responsible (R) theo RACI.
-5. Mỗi Issue phải có Milestone tương ứng WBS cấp 2, Labels, Priority, Estimate, Start Date và Target Date.
-6. Khi commit tài liệu hoặc mã nguồn liên quan, dùng `Refs #<id>`; khi commit hoàn tất công việc có thể dùng `Closes #<id>` theo đúng tình trạng thực tế.
-7. Không tạo Issue thực thi cho các hạng mục Out-of-Scope.
+1. **Ánh xạ 1–1:** Mỗi gói công việc WBS Cấp 3 (`1.1.1` $\rightarrow$ `6.2.1`) tương ứng đúng **01 GitHub Issue** (`#1`–`#18`).
+2. **Quy ước tiêu đề Issue:** Đặt theo mã WBS ở đầu tiêu đề (`x.y.z – Tên gói công việc`, khuyến nghị chuẩn hóa tiền tố `[WBS-x.y.z]` khi rà soát nộp bài).
+3. **Cấu trúc nội dung Issue:** Có đủ mã WBS, mô tả từ Từ điển WBS, sản phẩm đầu ra (Deliverable), quan hệ phụ thuộc (`Depends on #id`) và tối thiểu **02 tiêu chí nghiệm thu (Acceptance Criteria)** dạng checklist.
+4. **Phân công & Ước lượng đồng bộ:** `Assignees` bám sát vai trò `R`/`A` trong RACI (`04_raci_va_kiem_soat_pham_vi.md`); trường `Estimate` (đơn vị giờ công) và `Start Date`/`Target Date` đồng bộ giữa `View 2` (Table), `View 3` (Roadmap) và hồ sơ ước lượng nguồn lực (`03-uoc-luong-nguon-luc/`).
+5. **Milestone & Labels:** Gắn đủ `6 Milestones` theo WBS Cấp 2, `Labels` theo loại công việc (`type:*`) và mức ưu tiên (`priority:*`).
+6. **Liên kết Commit & Vòng đời Issue:** Commit trên nhánh `nhom10-66httt1` kèm `[task02]` và `Refs #<id>` (hoặc `Closes #<id>` khi hoàn tất); chỉ chuyển trạng thái sang `Done` sau khi thành viên giữ vai trò `A`/QA kiểm duyệt đạt Acceptance Criteria.
+7. **Bảo vệ ranh giới phạm vi:** Không tạo Issue thực thi cho các hạng mục thuộc danh sách `Out-of-Scope` ở Task 01; mọi phát sinh ngoài phạm vi phải đi qua quy trình Change Request (`CR`).
 
 ## 4. Đối chiếu trạng thái theo báo cáo nhóm
 
