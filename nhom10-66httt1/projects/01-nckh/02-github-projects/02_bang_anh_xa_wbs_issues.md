@@ -22,28 +22,28 @@
 
 > **Quy ước dữ liệu bảng:** `Estimate` lấy theo giá trị kỳ vọng `E` (giờ công) đã cân bằng tải ở Task 03 (`03_danh_gia_va_can_bang_nguon_luc.md`); `Start Date` – `Target Date` đối chiếu trực tiếp từ `View 3` (Roadmap — `image-5.png`); `Assignees (GitHub)` ghi nhận tài khoản thực tế trên Project kèm ghi chú đối chiếu RACI nếu có sai khác cần đồng bộ.
 
-| Mã WBS | Tên gói công việc | Issue | Milestone | Người thực hiện (`R` theo RACI / `Assignees` GitHub) | Estimate | Start Date | Target Date | Phụ thuộc | Status |
+| Mã WBS | Tên gói công việc | Issue | Milestone | Người thực hiện (`R` theo RACI / `Assignees` sau cân bằng Task 03) | Estimate | Start Date | Target Date | Phụ thuộc | Status |
 |---|---|---:|---|---|---|---|---|---|---|
-| 1.1.1 | Thống nhất đề tài và phạm vi | [#8](https://github.com/hoanganhthu06/project-qldacnttt/issues/8) | GĐ1 – Quản lý dự án | Hoàng Thị Anh Thư, Vũ Thị Ánh (`hoanganhthu06`) | 4.0h | 02/11/2026 | 04/11/2026 | — | Done |
-| 1.1.2 | Lập kế hoạch tiến độ và phân công | [#9](https://github.com/hoanganhthu06/project-qldacnttt/issues/9) | GĐ1 – Quản lý dự án | Nguyễn Quang Huy, Hoàng Thị Anh Thư (`hoanganhthu06`) | 6.0h | 04/11/2026 | 06/11/2026 | `#8` | Done |
-| 1.2.1 | Họp nhóm và biên bản | [#10](https://github.com/hoanganhthu06/project-qldacnttt/issues/10) | GĐ1 – Quản lý dự án | Hoàng Thị Anh Thư & cả nhóm (`GiaHuy912`, `hoanganhthu06`) | 8.0h | 05/11/2026 | 08/11/2026 | `#8` | Done |
-| 1.2.2 | Báo cáo tiến độ và kiểm soát thay đổi | [#11](https://github.com/hoanganhthu06/project-qldacnttt/issues/11) | GĐ1 – Quản lý dự án | Hoàng Lã Gia Huy, Hoàng Thị Anh Thư (`GiaHuy912`, `HuyNguyen282`) | 6.0h | 07/11/2026 | 10/11/2026 | `#9` | Done |
-| 2.1.1 | Tổng quan tài liệu và nghiên cứu liên quan | [#12](https://github.com/hoanganhthu06/project-qldacnttt/issues/12) | GĐ2 – Nghiên cứu & phân tích yêu cầu | Vũ Thị Ánh, Hoàng Thị Anh Thư (`hoanganhthu06`) | 8.0h | 09/11/2026 | 12/11/2026 | `#8` | Done |
-| 2.1.2 | Khảo sát giải pháp tương tự | [#13](https://github.com/hoanganhthu06/project-qldacnttt/issues/13) | GĐ2 – Nghiên cứu & phân tích yêu cầu | Vũ Thị Ánh (`GiaHuy912`) | 4.0h | 11/11/2026 | 14/11/2026 | `#12` | Done |
-| 2.2.1 | Thu thập yêu cầu người dùng | [#14](https://github.com/hoanganhthu06/project-qldacnttt/issues/14) | GĐ2 – Nghiên cứu & phân tích yêu cầu | Vũ Thị Ánh, Hoàng Thị Anh Thư (`vungocanhs0701-debug`) | 6.0h | 12/11/2026 | 15/11/2026 | `#12`, `#13` | Done |
-| 2.2.2 | Đặc tả yêu cầu chức năng và phi chức năng | [#15](https://github.com/hoanganhthu06/project-qldacnttt/issues/15) | GĐ2 – Nghiên cứu & phân tích yêu cầu | Vũ Thị Ánh, Hoàng Thị Anh Thư (`hoanganhthu06`) | 7.0h | 15/11/2026 | 18/11/2026 | `#14` | In Review |
-| 3.1.1 | Thiết kế kiến trúc tổng thể | [#16](https://github.com/hoanganhthu06/project-qldacnttt/issues/16) | GĐ3 – Thiết kế | Nguyễn Quang Huy (`HuyNguyen282`) | 6.0h | 18/11/2026 | 22/11/2026 | `#15` | In Review |
-| 3.1.2 | Thiết kế cơ sở dữ liệu | [#17](https://github.com/hoanganhthu06/project-qldacnttt/issues/17) | GĐ3 – Thiết kế | Nguyễn Quang Huy (`vungocanhs0701-debug` — *cần đồng bộ RACI*) | 6.0h | 21/11/2026 | 13/12/2026 | `#15`, `#16` | In Progress |
-| 3.2.1 | Thiết kế Wireframe và giao diện người dùng | [#18](https://github.com/hoanganhthu06/project-qldacnttt/issues/18) | GĐ3 – Thiết kế | Vũ Thị Ánh (`HuyNguyen282` — *cần đồng bộ RACI*) | 7.0h | 21/11/2026 | 13/12/2026 | `#15` | In Progress |
-| 4.1.1 | Xây dựng API và xử lý nghiệp vụ | [#1](https://github.com/hoanganhthu06/project-qldacnttt/issues/1) | GĐ4 – Xây dựng prototype | Nguyễn Quang Huy (`GiaHuy912`, `HuyNguyen282`) | 16.0h | 14/12/2026 | 21/12/2026 | `#16`, `#17` | Todo |
-| 4.2.1 | Xây dựng giao diện và kết nối API | [#2](https://github.com/hoanganhthu06/project-qldacnttt/issues/2) | GĐ4 – Xây dựng prototype | Nguyễn Quang Huy, Hoàng Thị Anh Thư, Vũ Thị Ánh, Hoàng Lã Gia Huy (`hoanganhthu06`) | 14.0h | 17/12/2026 | 27/12/2026 | `#18` | Todo |
-| 4.3.1 | Tích hợp và triển khai bản demo | [#3](https://github.com/hoanganhthu06/project-qldacnttt/issues/3) | GĐ4 – Xây dựng prototype | Hoàng Lã Gia Huy, Nguyễn Quang Huy (`hoanganhthu06`...) | 7.0h | 28/12/2026 | 02/01/2027 | `#1`, `#2` | Todo |
-| 5.1.1 | Lập kịch bản và thực hiện kiểm thử | [#4](https://github.com/hoanganhthu06/project-qldacnttt/issues/4) | GĐ5 – Kiểm thử & đánh giá | Hoàng Lã Gia Huy (`GiaHuy912`, `HuyNguyen282`) | 8.0h | 03/01/2027 | 06/01/2027 | `#3` | Todo |
-| 5.2.1 | Phân tích kết quả và hoàn thiện sản phẩm | [#5](https://github.com/hoanganhthu06/project-qldacnttt/issues/5) | GĐ5 – Kiểm thử & đánh giá | Hoàng Lã Gia Huy, Hoàng Thị Anh Thư, Nguyễn Quang Huy (`GiaHuy912`, `hoanganhthu06`...) | 8.0h | 06/01/2027 | 09/01/2027 | `#4` | Todo |
-| 6.1.1 | Viết báo cáo tổng kết | [#6](https://github.com/hoanganhthu06/project-qldacnttt/issues/6) | GĐ6 – Báo cáo & bàn giao | Hoàng Thị Anh Thư, Vũ Thị Ánh (`GiaHuy912`, `hoanganhthu06`...) | 9.0h | 09/01/2027 | 11/01/2027 | `#5` | Todo *(Table)* / Done *(Board)* |
-| 6.2.1 | Chuẩn bị slide và thuyết trình | [#7](https://github.com/hoanganhthu06/project-qldacnttt/issues/7) | GĐ6 – Báo cáo & bàn giao | Hoàng Thị Anh Thư & cả nhóm (`hoanganhthu06`) | 7.0h | 07/01/2027 | 12/01/2027 | `#6` | Backlog |
+| 1.1.1 | Thống nhất đề tài và phạm vi | [#8](https://github.com/hoanganhthu06/project-qldacnttt/issues/8) | GĐ1 – Quản lý dự án | Hoàng Thị Anh Thư (`hoanganhthu06`), Vũ Thị Ánh (`vungocanhs0701-debug`) | 5.5h | 02/11/2026 | 04/11/2026 | — | Done |
+| 1.1.2 | Lập kế hoạch tiến độ và phân công | [#9](https://github.com/hoanganhthu06/project-qldacnttt/issues/9) | GĐ1 – Quản lý dự án | Hoàng Thị Anh Thư (`hoanganhthu06`), Nguyễn Quang Huy (`HuyNguyen282`) | 7.5h | 04/11/2026 | 08/11/2026 | `#8` | Done |
+| 1.2.1 | Họp nhóm và biên bản | [#10](https://github.com/hoanganhthu06/project-qldacnttt/issues/10) | GĐ1 – Quản lý dự án | Hoàng Thị Anh Thư & cả nhóm (`hoanganhthu06`, `vungocanhs0701-debug`, `GiaHuy912`, `HuyNguyen282`) | 21.0h | 02/11/2026 | 10/01/2027 | `#8` | In Progress |
+| 1.2.2 | Báo cáo tiến độ và kiểm soát thay đổi | [#11](https://github.com/hoanganhthu06/project-qldacnttt/issues/11) | GĐ1 – Quản lý dự án | Hoàng Lã Gia Huy (`GiaHuy912`), Hoàng Thị Anh Thư (`hoanganhthu06`) | 8.5h | 07/11/2026 | 10/01/2027 | `#9` | In Progress |
+| 2.1.1 | Tổng quan tài liệu và nghiên cứu liên quan | [#12](https://github.com/hoanganhthu06/project-qldacnttt/issues/12) | GĐ2 – Nghiên cứu & phân tích yêu cầu | Vũ Thị Ánh (`vungocanhs0701-debug`), Hoàng Thị Anh Thư (`hoanganhthu06`) | 11.5h | 09/11/2026 | 14/11/2026 | `#8` | Done |
+| 2.1.2 | Khảo sát giải pháp tương tự | [#13](https://github.com/hoanganhthu06/project-qldacnttt/issues/13) | GĐ2 – Nghiên cứu & phân tích yêu cầu | Vũ Thị Ánh (`vungocanhs0701-debug`) | 6.5h | 11/11/2026 | 15/11/2026 | `#12` | Done |
+| 2.2.1 | Thu thập yêu cầu người dùng | [#14](https://github.com/hoanganhthu06/project-qldacnttt/issues/14) | GĐ2 – Nghiên cứu & phân tích yêu cầu | Vũ Thị Ánh (`vungocanhs0701-debug`), Hoàng Thị Anh Thư (`hoanganhthu06`), Hoàng Lã Gia Huy (`GiaHuy912`) | 9.5h | 12/11/2026 | 18/11/2026 | `#12`, `#13` | Done |
+| 2.2.2 | Đặc tả yêu cầu chức năng và phi chức năng | [#15](https://github.com/hoanganhthu06/project-qldacnttt/issues/15) | GĐ2 – Nghiên cứu & phân tích yêu cầu | Vũ Thị Ánh (`vungocanhs0701-debug`), Hoàng Thị Anh Thư (`hoanganhthu06`) | 11.5h | 16/11/2026 | 21/11/2026 | `#14` | In Review |
+| 3.1.1 | Thiết kế kiến trúc tổng thể | [#16](https://github.com/hoanganhthu06/project-qldacnttt/issues/16) | GĐ3 – Thiết kế | Nguyễn Quang Huy (`HuyNguyen282`) | 10.5h | 20/11/2026 | 27/11/2026 | `#15` | In Review |
+| 3.1.2 | Thiết kế cơ sở dữ liệu | [#17](https://github.com/hoanganhthu06/project-qldacnttt/issues/17) | GĐ3 – Thiết kế | Nguyễn Quang Huy (`HuyNguyen282`) | 8.5h | 26/11/2026 | 10/12/2026 | `#15`, `#16` | In Progress |
+| 3.2.1 | Thiết kế Wireframe và giao diện người dùng | [#18](https://github.com/hoanganhthu06/project-qldacnttt/issues/18) | GĐ3 – Thiết kế | Vũ Thị Ánh (`vungocanhs0701-debug`) | 11.5h | 23/11/2026 | 13/12/2026 | `#15` | In Progress |
+| 4.1.1 | Xây dựng API và xử lý nghiệp vụ | [#1](https://github.com/hoanganhthu06/project-qldacnttt/issues/1) | GĐ4 – Xây dựng prototype | Nguyễn Quang Huy (`HuyNguyen282`), Hoàng Thị Anh Thư (`hoanganhthu06`) | 36.5h | 10/12/2026 | 25/12/2026 | `#16`, `#17` | Todo |
+| 4.2.1 | Xây dựng giao diện và kết nối API | [#2](https://github.com/hoanganhthu06/project-qldacnttt/issues/2) | GĐ4 – Xây dựng prototype | Nguyễn Quang Huy (`HuyNguyen282`), Hoàng Thị Anh Thư (`hoanganhthu06`), Vũ Thị Ánh (`vungocanhs0701-debug`), Hoàng Lã Gia Huy (`GiaHuy912`) | 30.5h | 14/12/2026 | 27/12/2026 | `#18` | Todo |
+| 4.3.1 | Tích hợp và triển khai bản demo | [#3](https://github.com/hoanganhthu06/project-qldacnttt/issues/3) | GĐ4 – Xây dựng prototype | Hoàng Lã Gia Huy (`GiaHuy912`), Nguyễn Quang Huy (`HuyNguyen282`), Hoàng Thị Anh Thư (`hoanganhthu06`) | 13.0h | 28/12/2026 | 03/01/2027 | `#1`, `#2` | Todo |
+| 5.1.1 | Lập kịch bản và thực hiện kiểm thử | [#4](https://github.com/hoanganhthu06/project-qldacnttt/issues/4) | GĐ5 – Kiểm thử & đánh giá | Hoàng Lã Gia Huy (`GiaHuy912`) | 12.5h | 02/01/2027 | 06/01/2027 | `#3` | Todo |
+| 5.2.1 | Phân tích kết quả và hoàn thiện sản phẩm | [#5](https://github.com/hoanganhthu06/project-qldacnttt/issues/5) | GĐ5 – Kiểm thử & đánh giá | Hoàng Lã Gia Huy (`GiaHuy912`), Nguyễn Quang Huy (`HuyNguyen282`), Hoàng Thị Anh Thư (`hoanganhthu06`), Vũ Thị Ánh (`vungocanhs0701-debug`) | 16.0h | 05/01/2027 | 09/01/2027 | `#4` | Todo |
+| 6.1.1 | Viết báo cáo tổng kết | [#6](https://github.com/hoanganhthu06/project-qldacnttt/issues/6) | GĐ6 – Báo cáo & bàn giao | Hoàng Thị Anh Thư (`hoanganhthu06`), Vũ Thị Ánh (`vungocanhs0701-debug`) | 17.5h | 04/01/2027 | 11/01/2027 | `#5` | Todo *(Table)* / Done *(Board)* |
+| 6.2.1 | Chuẩn bị slide và thuyết trình | [#7](https://github.com/hoanganhthu06/project-qldacnttt/issues/7) | GĐ6 – Báo cáo & bàn giao | Hoàng Thị Anh Thư & cả nhóm (`hoanganhthu06`, `vungocanhs0701-debug`, `HuyNguyen282`, `GiaHuy912`) | 11.5h | 08/01/2027 | 12/01/2027 | `#6` | Backlog |
 
-> **Ghi chú đồng bộ:** Tổng nỗ lực 18 gói WBS là **`137.0h`** (khớp 100% bảng PERT Task 03). Trên GitHub Project `projects/7`, cần bổ sung cột `Estimate` hiển thị trực tiếp tại `View 2` (Table) và rà soát lại `Assignees` ở `#17`, `#18` cùng trạng thái `#6`, `#7` cho thống nhất giữa các View.
+> **Ghi chú đồng bộ:** Tổng nỗ lực 18 gói WBS là **`249.5h`** (khớp 100% bảng PERT Task 03). Trên GitHub Project `projects/7`, cần cập nhật lại trường `Estimate`, `Assignees` (`#17`, `#18` và các gói đồng thực hiện), `Start/Target Date` theo bảng này và chuẩn hóa trạng thái `#6`, `#7` trên cả 3 View.
 
 ## 3. Quy tắc truy vết và đồng bộ GitHub Projects
 
@@ -76,20 +76,20 @@
 
 | Milestone (WBS Cấp 2) | Số Issue | Danh sách Issue | Tổng `Estimate` | Tỷ trọng |
 |---|---:|---|---:|---:|
-| GĐ1 – Quản lý dự án | 4 | `#8`, `#9`, `#10`, `#11` | `24.0h` | `17.5%` |
-| GĐ2 – Nghiên cứu & phân tích yêu cầu | 4 | `#12`, `#13`, `#14`, `#15` | `25.0h` | `18.2%` |
-| GĐ3 – Thiết kế | 3 | `#16`, `#17`, `#18` | `19.0h` | `13.9%` |
-| GĐ4 – Xây dựng prototype | 3 | `#1`, `#2`, `#3` | `37.0h` | `27.0%` |
-| GĐ5 – Kiểm thử & đánh giá | 2 | `#4`, `#5` | `16.0h` | `11.7%` |
-| GĐ6 – Báo cáo & bàn giao | 2 | `#6`, `#7` | `16.0h` | `11.7%` |
-| **Tổng toàn dự án** | **18** | **`#1`–`#18`** | **`137.0h`** | **`100.0%`** |
+| GĐ1 – Quản lý dự án | 4 | `#8`, `#9`, `#10`, `#11` | `42.5h` | `17.0%` |
+| GĐ2 – Nghiên cứu & phân tích yêu cầu | 4 | `#12`, `#13`, `#14`, `#15` | `39.0h` | `15.6%` |
+| GĐ3 – Thiết kế | 3 | `#16`, `#17`, `#18` | `30.5h` | `12.2%` |
+| GĐ4 – Xây dựng prototype | 3 | `#1`, `#2`, `#3` | `80.0h` | `32.1%` |
+| GĐ5 – Kiểm thử & đánh giá | 2 | `#4`, `#5` | `28.5h` | `11.4%` |
+| GĐ6 – Báo cáo & bàn giao | 2 | `#6`, `#7` | `29.0h` | `11.6%` |
+| **Tổng toàn dự án** | **18** | **`#1`–`#18`** | **`249.5h`** | **`100.0%`** |
 
 ## 5. Kiểm tra hoàn thiện
 
 - [x] Đủ `18/18` mã WBS Cấp 3 (`1.1.1` $\rightarrow$ `6.2.1`), không thiếu hoặc trùng.
 - [x] Gắn đúng đường dẫn từng Issue (`#1`–`#18`) trong kho Fork `hoanganhthu06/project-qldacnttt`.
 - [x] Đã gán đủ `6 Milestones` theo WBS Cấp 2 cho toàn bộ 18 Issues.
-- [x] Đã điền đủ `Estimate` (`137.0h` khớp Task 03), `Start Date` và `Target Date` theo `View 3` (Roadmap).
+- [x] Đã đồng bộ `Estimate` (`249.5h` khớp Task 03) và khung `Start Date` / `Target Date` (`02/11/2026 – 12/01/2027`).
 - [x] Đã xác minh quan hệ phụ thuộc (`Depends on #id`) logic theo trình tự WBS.
 - [ ] Đồng bộ `Assignees` trên GitHub Project cho `#17` (`HuyNguyen282`) và `#18` (`vungocanhs0701-debug`) khớp RACI và bổ sung cột `Estimate` hiển thị trên `View 2` (Table).
 - [ ] Kiểm tra mô tả của từng Issue trên GitHub đảm bảo có đủ `Deliverable` và tối thiểu 02 `Acceptance Criteria`.

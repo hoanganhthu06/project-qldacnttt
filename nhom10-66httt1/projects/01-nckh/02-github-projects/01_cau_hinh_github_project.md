@@ -41,13 +41,13 @@ Mỗi giai đoạn WBS Cấp 2 được thiết lập thành 01 Milestone trên 
 
 | STT | Tên Milestone | Mã & Tên WBS Cấp 2 | Các Issue thuộc giai đoạn | Khung thời gian (`Start` – `Target`) | Due date Milestone | Tổng `Estimate` |
 | :-: | :--- | :--- | :--- | :---: | :---: | :---: |
-| 1 | `GĐ1 – Quản lý dự án` | `1. Quản lý dự án` | `#8`, `#9`, `#10`, `#11` | `02/11/2026 – 10/11/2026` | `10/11/2026` | `24.0h` |
-| 2 | `GĐ2 – Nghiên cứu & phân tích yêu cầu` | `2. Nghiên cứu và phân tích yêu cầu` | `#12`, `#13`, `#14`, `#15` | `09/11/2026 – 18/11/2026` | `18/11/2026` | `25.0h` |
-| 3 | `GĐ3 – Thiết kế` | `3. Thiết kế` | `#16`, `#17`, `#18` | `18/11/2026 – 13/12/2026` | `13/12/2026` | `19.0h` |
-| 4 | `GĐ4 – Xây dựng prototype` | `4. Xây dựng sản phẩm mẫu (prototype)` | `#1`, `#2`, `#3` | `14/12/2026 – 02/01/2027` | `02/01/2027` | `37.0h` |
-| 5 | `GĐ5 – Kiểm thử & đánh giá` | `5. Kiểm thử và đánh giá` | `#4`, `#5` | `03/01/2027 – 09/01/2027` | `09/01/2027` | `16.0h` |
-| 6 | `GĐ6 – Báo cáo & bàn giao` | `6. Báo cáo và bàn giao` | `#6`, `#7` | `07/01/2027 – 12/01/2027` | `12/01/2027` | `16.0h` |
-| | **Tổng cộng** | **6 Giai đoạn** | **18 Issues (`#1`–`#18`)** | **`02/11/2026 – 12/01/2027`** | **7 tuần thực hiện** | **`137.0h`** |
+| 1 | `GĐ1 – Quản lý dự án` | `1. Quản lý dự án` | `#8`, `#9`, `#10`, `#11` | `02/11/2026 – 10/01/2027` *(khởi tạo Tuần 1, họp/giám sát suốt đợt)* | `10/01/2027` | `42.5h` |
+| 2 | `GĐ2 – Nghiên cứu & phân tích yêu cầu` | `2. Nghiên cứu và phân tích yêu cầu` | `#12`, `#13`, `#14`, `#15` | `09/11/2026 – 21/11/2026` | `21/11/2026` | `39.0h` |
+| 3 | `GĐ3 – Thiết kế` | `3. Thiết kế` | `#16`, `#17`, `#18` | `20/11/2026 – 13/12/2026` | `13/12/2026` | `30.5h` |
+| 4 | `GĐ4 – Xây dựng prototype` | `4. Xây dựng sản phẩm mẫu (prototype)` | `#1`, `#2`, `#3` | `10/12/2026 – 03/01/2027` | `03/01/2027` | `80.0h` |
+| 5 | `GĐ5 – Kiểm thử & đánh giá` | `5. Kiểm thử và đánh giá` | `#4`, `#5` | `02/01/2027 – 09/01/2027` | `09/01/2027` | `28.5h` |
+| 6 | `GĐ6 – Báo cáo & bàn giao` | `6. Báo cáo và bàn giao` | `#6`, `#7` | `04/01/2027 – 12/01/2027` | `12/01/2027` | `29.0h` |
+| | **Tổng cộng** | **6 Giai đoạn** | **18 Issues (`#1`–`#18`)** | **`02/11/2026 – 12/01/2027`** | **`10 tuần 2 ngày` (`8 tuần` hiệu dụng)** | **`249.5h`** |
 
 ---
 
@@ -96,7 +96,7 @@ Project [quản lý nhiệm vụ - nhóm 10](https://github.com/users/hoanganhth
 | 5 | `Labels` | Built-in (Label) | `type:*`, `priority:*`, `blocked`, `out-of-scope` | Phân loại loại hình công việc, ưu tiên và ranh giới phạm vi |
 | 6 | `Start Date` | Date | `DD/MM/YYYY` (trùng khung `02/11/2026 – 12/01/2027`) | Ngày bắt đầu kế hoạch, dùng để vẽ thanh thời gian trên `Roadmap` |
 | 7 | `Target Date` | Date | `DD/MM/YYYY` | Ngày hoàn thành dự kiến trên `Roadmap` |
-| 8 | `Estimate` | Number | Giờ công kỳ vọng `E` (đơn vị: giờ `h`, tổng `137.0h`) | Đo nỗ lực thực tế và cân bằng tải nguồn lực theo Task 03 |
+| 8 | `Estimate` | Number | Giờ công kỳ vọng `E` (đơn vị: giờ `h`, tổng `249.5h`) | Đo nỗ lực thực tế và cân bằng tải nguồn lực theo Task 03 |
 | 9 | `Priority` | Single select | `High`, `Medium`, `Low` | Lọc và sắp xếp thứ tự ưu tiên thực thi trên Table |
 | 10 | `Phase` | Single select | `GĐ1` $\rightarrow$ `GĐ6` | Hỗ trợ gom nhóm (`Group by`) theo giai đoạn trên Table/Board |
 
