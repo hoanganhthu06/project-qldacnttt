@@ -18,7 +18,7 @@ Thông tin nhân sự dưới đây được đồng bộ trực tiếp từ t�
 | Mã | Họ và Tên | Mã Sinh Viên | Vai trò trong dự án | Nhiệm vụ & Trách nhiệm trọng tâm | Tỷ lệ đóng góp | Email |
 | :---: | :--- | :---: | :--- | :--- | :---: | :--- |
 | **TV1** | **Hoàng Thị Anh Thư** | `2451160830` | Nhóm trưởng (PM) | Quản lý kho lưu trữ GitHub, lập Project Charter, biên bản họp, điều phối tiến độ, phê duyệt mốc bàn giao và tổng hợp báo cáo. | 100% | `yuukiyui2211@gmail.com` |
-| **TV2** | **Vũ Thị Anh** | `2451160748` | Thành viên (BA) | Lập Scope Statement, tổng quan tài liệu, khảo sát giải pháp, phân tích yêu cầu chức năng/phi chức năng và thiết kế wireframe minh họa. | 100% | `vungocanhs0701@gmail.com` |
+| **TV2** | **Vũ Thị Ánh** | `2451160748` | Thành viên (BA) | Lập Scope Statement, tổng quan tài liệu, khảo sát giải pháp, phân tích yêu cầu chức năng/phi chức năng và thiết kế wireframe minh họa. | 100% | `vungocanhs0701@gmail.com` |
 | **TV3** | **Nguyễn Quang Huy** | `2451160790` | Thành viên (Planner/Dev) | Xây dựng WBS, biểu đồ Gantt, kế hoạch nhân lực/chi phí và phát triển kỹ thuật (Kiến trúc hệ thống, CSDL, Backend/API AI, Frontend). | 100% | `huyquanhoa26@gmail.com` |
 | **TV4** | **Hoàng Lã Gia Huy** | `2451160788` | Thành viên (Risk & QA) | Lập Sổ đăng ký rủi ro (Risk Register), báo cáo tiến độ định kỳ, kiểm soát phạm vi (RACI / Change Request), lập kịch bản và đảm bảo chất lượng (QA). | 100% | `giahuyc546@gmail.com` |
 
@@ -65,7 +65,7 @@ Thông tin nhân sự dưới đây được đồng bộ trực tiếp từ t�
 | `6.1.1` | Viết báo cáo tổng kết | **A/R** | **R** | C | C | Anh Thư tổng hợp báo cáo tổng kết đồ án (`baocao_doan.pdf`); Vũ Anh hỗ trợ hoàn thiện nội dung phạm vi/SRS. |
 | `6.2.1` | Chuẩn bị slide và thuyết trình | **A/R** | **R** | **R** | **R** | Hoàn thiện slide thuyết trình, kịch bản bảo vệ và cả 4 thành viên cùng tham gia trình bày. |
 
-> **Ghi chú phạm vi thực hiện theo `danhsachnhom.md`:** Hiện tại nhóm tập trung hoàn thiện bộ hồ sơ quản lý dự án (chưa triển khai mã nguồn demo); do đó các gói thuộc Giai đoạn 4 và Giai đoạn 5 (`4.1.1` $\rightarrow$ `5.2.1`) được ánh xạ trách nhiệm sẵn làm đường cơ sở kiểm soát khi dự án bước sang pha xây dựng sản phẩm mẫu (prototype).
+> **Ghi chú phạm vi thực hiện:** Nhóm triển khai song song bộ hồ sơ quản lý dự án theo từng học phần/nhiệm vụ cùng bản sản phẩm mẫu (Prototype Web V1.0); do đó các gói thuộc Giai đoạn 4 và Giai đoạn 5 (`4.1.1` $\rightarrow$ `5.2.1`) được ánh xạ trách nhiệm sẵn làm đường cơ sở kiểm soát khi bước sang pha xây dựng và kiểm thử Prototype.
 
 ### 2.2. Kiểm tra cân bằng tải và tính hợp lệ của ma trận RACI
 
@@ -74,7 +74,7 @@ Thông tin nhân sự dưới đây được đồng bộ trực tiếp từ t�
 | Thành viên | Số gói `A/R` | Số gói chỉ `A` | Số gói chỉ `R` | Tổng số lần giữ `A` | Tổng số lần giữ `R` | Số lần giữ `C` | Số lần giữ `I` | Tổng số gói tham gia |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Hoàng Thị Anh Thư (PM)** | 4 | 4 | 0 | **8** | **4** | 3 | 7 | **18 / 18** |
-| **Vũ Thị Anh (BA)** | 4 | 0 | 4 | **4** | **8** | 8 | 2 | **18 / 18** |
+| **Vũ Thị Ánh (BA)** | 4 | 0 | 4 | **4** | **8** | 8 | 2 | **18 / 18** |
 | **Nguyễn Quang Huy (Planner/Dev)** | 4 | 0 | 5 | **4** | **9** | 7 | 2 | **18 / 18** |
 | **Hoàng Lã Gia Huy (Risk & QA)** | 2 | 0 | 4 | **2** | **6** | 10 | 2 | **18 / 18** |
 | **Tổng hợp toàn nhóm** | **14** | **4** | **13** | **18** | **27** | **28** | **13** | **100% hợp lệ** |
@@ -82,7 +82,7 @@ Thông tin nhân sự dưới đây được đồng bộ trực tiếp từ t�
 **Kết luận kiểm tra hợp lệ:**
 - **Tổng số vai trò `A` toàn bảng = 18/18 gói WBS:** Mỗi gói công việc chỉ có duy nhất 01 thành viên chịu trách nhiệm phê duyệt cuối cùng.
 - **Độ phủ thực thi:** Tất cả 18 gói công việc đều có từ 01 đến 04 thành viên trực tiếp thực hiện (`R` hoặc `A/R`).
-- **Tính cân bằng theo chuyên môn:** **Hoàng Thị Anh Thư** giữ vai trò điều phối và phê duyệt ở các mốc quản lý/bàn giao (`A` ở 8 gói); **Vũ Thị Anh** dẫn dắt khối khảo sát, phân tích yêu cầu & wireframe (`R` ở 8 gói); **Nguyễn Quang Huy** phụ trách kế hoạch WBS/Gantt và khối thiết kế/phát triển kỹ thuật (`R` ở 9 gói); **Hoàng Lã Gia Huy** phụ trách kiểm soát tiến độ, Change Request, rủi ro và đảm bảo chất lượng (`R` ở 6 gói, `C` ở 10 gói).
+- **Tính cân bằng theo chuyên môn:** **Hoàng Thị Anh Thư** giữ vai trò điều phối và phê duyệt ở các mốc quản lý/bàn giao (`A` ở 8 gói); **Vũ Thị Ánh** dẫn dắt khối khảo sát, phân tích yêu cầu & wireframe (`R` ở 8 gói); **Nguyễn Quang Huy** phụ trách kế hoạch WBS/Gantt và khối thiết kế/phát triển kỹ thuật (`R` ở 9 gói); **Hoàng Lã Gia Huy** phụ trách kiểm soát tiến độ, Change Request, rủi ro và đảm bảo chất lượng (`R` ở 6 gói, `C` ở 10 gói).
 
 ---
 
@@ -111,7 +111,7 @@ Dự án áp dụng kỷ luật phân tầng ưu tiên **MoSCoW** làm bộ lọ
 ### 3.3. Nhịp kiểm soát và trách nhiệm theo dõi
 
 - **Kiểm tra định kỳ hàng tuần (`1.2.1` & `1.2.2`):** Hoàng Thị Anh Thư (PM) chủ trì họp nhóm, Hoàng Lã Gia Huy (Risk & QA) đối chiếu tiến độ các gói WBS đang mở với tiêu chí nghiệm thu của Từ điển WBS và cập nhật các nguy cơ trôi phạm vi vào Risk Register.
-- **Đối chiếu nghiệp vụ & kế hoạch:** Vũ Thị Anh (BA) đối chiếu mọi yêu cầu phát sinh với Scope Statement/SRS; Nguyễn Quang Huy (Planner/Dev) đánh giá tác động lên WBS, biểu đồ Gantt, ước lượng chi phí và tính khả thi kỹ thuật.
+- **Đối chiếu nghiệp vụ & kế hoạch:** Vũ Thị Ánh (BA) đối chiếu mọi yêu cầu phát sinh với Scope Statement/SRS; Nguyễn Quang Huy (Planner/Dev) đánh giá tác động lên WBS, biểu đồ Gantt, ước lượng chi phí và tính khả thi kỹ thuật.
 - **Kiểm soát trên kho GitHub (`nhom10-66httt1`):** Hoàng Thị Anh Thư kiểm soát cấu trúc thư mục và nhánh `nhom10-66httt1`; mọi commit/tài liệu cập nhật phải gắn đúng mã nhiệm vụ hoặc mã CR đã duyệt.
 
 ---
@@ -150,7 +150,7 @@ Dự án áp dụng kỷ luật phân tầng ưu tiên **MoSCoW** làm bộ lọ
 - **Bước 2 – Ghi nhận vào Nhật ký thay đổi & Sàng lọc sơ bộ (Log & Screen):**
   **Hoàng Lã Gia Huy (Risk & QA)** cấp mã định danh duy nhất (`CR-01`, `CR-02`, ...), ghi nhận vào **Change Log** và đối chiếu nhanh với bảng MoSCoW. Các đề xuất rơi vào nhóm **Won't-Have** (tích hợp LMS trường, Gamification, AI giải bài tập) bị từ chối ngay để tránh lãng phí nguồn lực phân tích.
 - **Bước 3 – Đánh giá tác động đa chiều (Impact Analysis):**
-  **Hoàng Lã Gia Huy** phối hợp với **Vũ Thị Anh (BA)** và **Nguyễn Quang Huy (Planner/Dev)** hoàn tất đánh giá tác động trong tối đa 24 giờ theo **04 tiêu chí** và phân loại mức độ như sau:
+  **Hoàng Lã Gia Huy** phối hợp với **Vũ Thị Ánh (BA)** và **Nguyễn Quang Huy (Planner/Dev)** hoàn tất đánh giá tác động trong tối đa 24 giờ theo **04 tiêu chí** và phân loại mức độ như sau:
 
 | Mức độ tác động | Phạm vi & WBS | Tiến độ (Gantt) | Chi phí / Nhân lực | Kỹ thuật & Rủi ro (AI / CSDL / QA) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -190,7 +190,7 @@ Bảng dưới đây lưu vết toàn bộ các yêu cầu thay đổi trong su�
 
 | Mã CR | Ngày đề xuất | Người đề xuất | Nội dung đề xuất | WBS ảnh hưởng | Phân tích tác động tóm tắt | Mức độ | Trạng thái quyết định | Ghi chú xử lý |
 | :---: | :---: | :--- | :--- | :---: | :--- | :---: | :--- | :--- |
-| `CR-01` *(Minh họa)* | `12/12/2026` | Vũ Thị Anh (BA) | Tích hợp đồng bộ hai chiều lịch tự học sang Google Calendar qua OAuth2 | `3.1.1`, `4.1.1`, `4.2.1`, `5.1.1` | Thuộc nhóm *Could-Have*; phát sinh +4 ngày công cấu hình OAuth2/Google Calendar API và làm trễ mốc tích hợp `4.3.1`. | **Cao** | **Hoãn sang V1.1+** | Bảo vệ tiến độ V1.0 (MVP); ghi nhận vào backlog V1.2. |
+| `CR-01` *(Minh họa)* | `12/12/2026` | Vũ Thị Ánh (BA) | Tích hợp đồng bộ hai chiều lịch tự học sang Google Calendar qua OAuth2 | `3.1.1`, `4.1.1`, `4.2.1`, `5.1.1` | Thuộc nhóm *Could-Have*; phát sinh +4 ngày công cấu hình OAuth2/Google Calendar API và làm trễ mốc tích hợp `4.3.1`. | **Cao** | **Hoãn sang V1.1+** | Bảo vệ tiến độ V1.0 (MVP); ghi nhận vào backlog V1.2. |
 | `CR-02` *(Minh họa)* | `15/12/2026` | Hoàng Lã Gia Huy (Risk & QA) | Cho phép sinh viên chỉnh sửa nhanh giờ bắt đầu/kết thúc của 01 phiên học đơn lẻ trên giao diện lịch tuần | `3.2.1`, `4.1.1`, `4.2.1` | Không đổi schema CSDL, công sức bổ sung $\approx$ 0.5 ngày công; giúp xử lý tình huống phát sinh việc đột xuất. | **Thấp** | **Phê duyệt** | Cập nhật đặc tả chỉnh sửa phiên học và bổ sung test case kiểm tra chống trùng giờ cố định. |
 
 ---

@@ -25,8 +25,8 @@
 | :-: | :--- | :---: | :--- | :--- |
 | 1 | **Hoàng Thị Anh Thư** *(nhóm trưởng)* | `2451160830` | PM | `1.1.1`, `1.1.2`, `1.2.1`, `1.2.2`, hỗ trợ `2.1.1`, `2.2.1`, `4.1.1`, `4.2.1`, `6.1.1`, `6.2.1` |
 | 2 | **Vũ Thị Ánh** | `2451160748` | BA | `2.1.1`, `2.1.2`, `2.2.1`, `2.2.2`, `3.2.1`, hỗ trợ `4.2.1`, `6.1.1` |
-| 3 | **Hoàng Lã Gia Huy** | `2451160788` | Risk & QA | `1.2.2`, `4.2.1`, `4.3.1`, `5.1.1`, `5.2.1`, hỗ trợ `2.2.1` |
-| 4 | **Nguyễn Quang Huy** | `2451160790` | Planner / Dev | `1.1.2`, `3.1.1`, `3.1.2`, `4.1.1`, `4.2.1`, `4.3.1`, `5.2.1` |
+| 3 | **Hoàng Lã Gia Huy** | `2451160788` | Risk & QA | `1.2.2`, `2.2.1`, `3.1.2`, `4.1.1`, `4.2.1`, `4.3.1`, `5.1.1`, `5.2.1`, `6.1.1` |
+| 4 | **Nguyễn Quang Huy** | `2451160790` | Planner / Dev | `1.1.2`, `3.1.1`, `3.1.2`, `4.1.1`, `4.2.1`, `4.3.1`, `5.2.1`, `6.2.1` |
 
 ---
 
@@ -70,11 +70,11 @@ $$\text{Available Hours} = (\text{Số tuần làm được}) \times (\text{Gi�
 | :-- | :-: | :-: | :-: | :-: |
 | **Hoàng Thị Anh Thư** | 8 | 12 | 0.75 | **72** |
 | **Vũ Thị Ánh** | 8 | 12 | 0.75 | **72** |
-| **Hoàng Lã Gia Huy** | 8 | 10 | 0.70 | **56** |
-| **Nguyễn Quang Huy** | 8 | 15 | 0.75 | **90** |
-| **Tổng nhóm** | **8 tuần** | **49 giờ/tuần** *(thô)* | — | **290** |
+| **Hoàng Lã Gia Huy** | 8 | 13 | 0.70 | **73** *(72.8 làm tròn)* |
+| **Nguyễn Quang Huy** | 8 | 12 | 0.75 | **72** |
+| **Tổng nhóm** | **8 tuần** | **49 giờ/tuần** *(thô)* | — | **289** |
 
-*Kiểm chứng tính toán:* `8 × 12 × 0.75 = 72`; `8 × 10 × 0.70 = 56`; `8 × 15 × 0.75 = 90` (tất cả đều ra số nguyên chính xác, tổng quỹ khả dụng = **`290 giờ`**).
+*Kiểm chứng tính toán:* `8 × 12 × 0.75 = 72`; `8 × 13 × 0.70 = 72,8` (làm tròn `73`) (tổng quỹ khả dụng = **`289 giờ`**, đồng đều mỗi thành viên ~`72–73 giờ`).
 
 ---
 
@@ -93,7 +93,7 @@ $$\text{Available Hours} = (\text{Số tuần làm được}) \times (\text{Gi�
 
 ## 6. Ngân sách dự án (Đồng bộ với Tệp 02 & Tệp 03)
 
-Số liệu dưới đây được đồng bộ 100% với tổng giờ công PERT sau cân bằng tải (`E = 249.50 giờ` tại Tệp 02 & Tệp 03), tách rõ **chi phí thực chi tối thiểu**, **dự phòng kỹ thuật** và **nhân công quy đổi giả định** theo vai trò thực tập/part-time CNTT:
+Số liệu dưới đây được đồng bộ 100% với tổng giờ công PERT sau cân bằng tải (`E = 250.00 giờ`, chia đều **`62.5 giờ/thành viên`** tại Tệp 02 & Tệp 03), tách rõ **chi phí thực chi tối thiểu**, **dự phòng kỹ thuật** và **nhân công quy đổi giả định** theo vai trò thực tập/part-time CNTT:
 
 | Khoản mục | Cơ sở tính & Đơn giá tham chiếu | Thành tiền (VNĐ) | Ghi chú |
 | :--- | :--- | :---: | :--- |
@@ -102,12 +102,12 @@ Số liệu dưới đây được đồng bộ 100% với tổng giờ công PE
 | - Dự phòng API AI (LLM Token test & demo) | Hạn mức dự phòng khi vượt Free Tier (Gemini/OpenAI) | 200.000 | Chỉ chi nếu vượt hạn mức Free Tier lúc test/bảo vệ |
 | - Dự phòng Hosting Demo (Render/Vercel) | Nâng gói Starter 1 tháng tránh *cold start* khi bảo vệ | 180.000 | Ưu tiên Free Tier + dự phòng XAMPP/Docker local |
 | - Hỗ trợ khảo sát & thử nghiệm 15–20 SV | In phiếu hướng dẫn test / hỗ trợ nhỏ khi đánh giá | 100.000 | Chỉ chi khi tổ chức thử nghiệm trực tiếp |
-| **2. Nhân công quy đổi giả định** *(sau cân bằng tải)* | Đơn giá phân hóa theo vai trò (`55k – 70k VNĐ/giờ`) | **15.870.000** | *Tổng `249.5 giờ` PERT (`249.5h`)* |
+| **2. Nhân công quy đổi giả định** *(sau cân bằng đều)* | Đơn giá phân hóa theo vai trò (`55k – 70k VNĐ/giờ`) | **15.625.000** | *Tổng `250.0 giờ` (`62.5h` × 4 thành viên)* |
 | - Hoàng Thị Anh Thư (PM) | `62.5 giờ × 65.000 VNĐ/giờ` | 4.062.500 | Điều phối PM, dữ liệu & hỗ trợ BE/FE |
-| - Vũ Thị Ánh (BA) | `61.5 giờ × 60.000 VNĐ/giờ` | 3.690.000 | Nghiên cứu, SRS, Wireframe & hỗ trợ UI |
-| - Hoàng Lã Gia Huy (Risk & QA) | `44.5 giờ × 55.000 VNĐ/giờ` | 2.447.500 | Kiểm soát rủi ro, deploy & QA |
-| - Nguyễn Quang Huy (Planner/Dev) | `81.0 giờ × 70.000 VNĐ/giờ` | 5.670.000 | Kiến trúc, CSDL, thuật toán AI & lõi FE/BE |
-| **3. Dự phòng rủi ro (15% nhân công quy đổi)** | `15% × 15.870.000 VNĐ` *(tương ứng `37.43h` dự phòng)* | **2.380.500** | Tách dòng riêng theo chuẩn QLDA |
-| **TỔNG DỰ TOÁN DỰ ÁN (`1 + 2 + 3`)** | **Thực chi SV: `200.000 – 680.000 VNĐ`** | **18.930.500** | Nhân công quy đổi chỉ phục vụ thực hành lập dự toán |
+| - Vũ Thị Ánh (BA) | `62.5 giờ × 60.000 VNĐ/giờ` | 3.750.000 | Nghiên cứu, SRS, Wireframe, Test Case & UI |
+| - Hoàng Lã Gia Huy (Risk & QA) | `62.5 giờ × 55.000 VNĐ/giờ` | 3.437.500 | Kiểm soát rủi ro, deploy, kiểm thử & QA |
+| - Nguyễn Quang Huy (Planner/Dev) | `62.5 giờ × 70.000 VNĐ/giờ` | 4.375.000 | Kiến trúc, CSDL, thuật toán AI & lõi FE/BE |
+| **3. Dự phòng rủi ro (15% nhân công quy đổi)** | `15% × 15.625.000 VNĐ` *(tương ứng `37.50h` dự phòng)* | **2.343.750** | Tách dòng riêng theo chuẩn QLDA |
+| **TỔNG DỰ TOÁN DỰ ÁN (`1 + 2 + 3`)** | **Thực chi SV: `200.000 – 680.000 VNĐ`** | **18.648.750** | Nhân công quy đổi chỉ phục vụ thực hành lập dự toán |
 
-> *Lưu ý:* Phần nhân công quy đổi (`15.870.000 VNĐ`) và dự phòng nhân công (`2.380.500 VNĐ`) là chi phí quy đổi giả định phục vụ thực hành quản lý dự án CNTT; sinh viên không chi trả khoản này bằng tiền mặt.
+> *Lưu ý:* Phần nhân công quy đổi (`15.625.000 VNĐ`) và dự phòng nhân công (`2.343.750 VNĐ`) là chi phí quy đổi giả định phục vụ thực hành quản lý dự án CNTT; sinh viên không chi trả khoản này bằng tiền mặt.

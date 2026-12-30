@@ -11,7 +11,7 @@
 | Giảng viên hướng dẫn | Đỗ Oanh Cường |
 | Kho lưu trữ (Fork) & Nhánh | [hoanganhthu06/project-qldacnttt](https://github.com/hoanganhthu06/project-qldacnttt) — nhánh `nhom10-66httt1` |
 | GitHub Project (Public) | [quản lý nhiệm vụ - nhóm 10](https://github.com/users/hoanganhthu06/projects/7) |
-| Khung thời gian & Tổng nỗ lực | `02/11/2026 – 12/01/2027` (`10 tuần 2 ngày` lịch trình; `8 tuần` hiệu dụng) — **18 Issues (`#1`–`#18`)**, tổng `Estimate` = **`249.5h`** |
+| Khung thời gian & Tổng nỗ lực | `02/11/2026 – 12/01/2027` (`10 tuần 2 ngày` lịch trình; `8 tuần` hiệu dụng) — **18 Issues (`#1`–`#18`)**, tổng `Estimate` = **`250.0h`** (`62.5h`/thành viên) |
 
 ### 1.1. Thành viên nhóm và tài khoản GitHub
 
@@ -26,61 +26,63 @@
 
 ## 2. Thống kê phân công và đánh giá cân bằng tải
 
-Dữ liệu phân tích dưới đây được tổng hợp từ bảng ánh xạ 18 gói WBS (`02_bang_anh_xa_wbs_issues.md`), bảng ước lượng giờ công PERT (`249.5h`, mức trung bình lý thuyết = **`62.38h`/thành viên**, tương đương `25.0%`/người; tổng quỹ khả dụng nhóm = **`290.0h`**) và ma trận trách nhiệm RACI (`04_raci_va_kiem_soat_pham_vi.md`).
+Dữ liệu phân tích dưới đây được tổng hợp từ bảng ánh xạ 18 gói WBS (`02_bang_anh_xa_wbs_issues.md`), bảng ước lượng giờ công PERT (`250.0h`, mức trung bình mục tiêu = **`62.5h`/thành viên**, tương đương `25.0%`/người; tổng quỹ khả dụng nhóm = **`289.0h`**) và ma trận trách nhiệm RACI (`04_raci_va_kiem_soat_pham_vi.md`).
 
-### 2.1. Thống kê tải theo người phụ trách chính 1–1 trên 18 Issues
+### 2.1. Thống kê tải theo người chủ trì 1–1 trên 18 Issues
 
-| Thành viên (`GitHub`) | Vai trò | Issue phụ trách chính | Số Issue | Tỷ trọng Issue | Tổng `Estimate` | Tỷ trọng giờ công | Chênh lệch so với TB (`62.38h`) | Đánh giá tải sơ bộ |
+| Thành viên (`GitHub`) | Vai trò | Issue chủ trì chính (`5–5–4–4`) | Số Issue | Tỷ trọng Issue | Tổng `Estimate` đứng tên | Tỷ trọng giờ công | Chênh lệch so với TB (`62.5h`) | Đánh giá tải sơ bộ |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Hoàng Thị Anh Thư** (`hoanganhthu06`) | PM | `#6`, `#7`, `#8`, `#9`, `#10`, `#11` | `6` | `33.3%` | **`71.5h`** | `28.7%` | `+9.12h` (`+14.6%`) | Cao do cộng dồn toàn bộ `#10` (`21.0h`), `#11` (`8.5h`) và `#6` (`17.5h`) |
-| **Vũ Thị Ánh** (`vungocanhs0701-debug`) | BA | `#12`, `#13`, `#14`, `#15`, `#18` | `5` | `27.8%` | **`50.5h`** | `20.2%` | `-11.88h` (`-19.0%`) | Thấp hơn thực tế nếu chưa tính phần đồng thực hiện `#6`, `#2` |
-| **Nguyễn Quang Huy** (`HuyNguyen282`) | Planner/Dev | `#1`, `#2`, `#16`, `#17` | `4` | `22.2%` | **`86.0h`** | `34.5%` | `+23.62h` (`+37.9%`) | **Cao nhất về giờ công** (nút thắt cổ chai GĐ4: `#1 + #2 = 67.0h`) |
-| **Hoàng Lã Gia Huy** (`GiaHuy912`) | Risk & QA | `#3`, `#4`, `#5` | `3` | `16.7%` | **`41.5h`** | `16.6%` | `-20.88h` (`-33.5%`) | Thấp nhất nếu chỉ tính 3 Issue đứng tên chính |
-| **Tổng cộng toàn dự án** | **4 TV** | **18 Issues (`#1`–`#18`)** | **`18`** | **`100.0%`** | **`249.5h`** | **`100.0%`** | **`0.00h`** | **Chênh lệch max–min = `44.5h`** |
+| **Hoàng Thị Anh Thư** (`hoanganhthu06`) | PM | `#6`, `#7`, `#8`, `#9`, `#10` | `5` | `27.8%` | **`63.0h`** | `25.2%` | `+0.5h` (`+0.8%`) | Gồm trọn `#10` họp cả nhóm (`21.0h`) và `#6` (`17.5h`) |
+| **Vũ Thị Ánh** (`vungocanhs0701-debug`) | BA | `#12`, `#13`, `#14`, `#15`, `#18` | `5` | `27.8%` | **`50.5h`** | `20.2%` | `-12.0h` (`-19.2%`) | Thấp hơn thực tế nếu chưa tính phần đồng thực hiện `#2`, `#4`, `#6` |
+| **Nguyễn Quang Huy** (`HuyNguyen282`) | Planner/Dev | `#1`, `#2`, `#16`, `#17` | `4` | `22.2%` | **`86.0h`** | `34.4%` | `+23.5h` (`+37.6%`) | **Cao nhất về giờ công** (nút thắt GĐ4: `#1 + #2 = 67.0h`) |
+| **Hoàng Lã Gia Huy** (`GiaHuy912`) | Risk & QA | `#11`, `#3`, `#4`, `#5` | `4` | `22.2%` | **`50.5h`** | `20.2%` | `-12.0h` (`-19.2%`) | Thấp hơn thực tế nếu chưa tính phần đồng thực hiện `#10`, `#14`, `#6` |
+| **Tổng cộng toàn dự án** | **4 TV** | **18 Issues (`#1`–`#18`)** | **`18`** | **`100.0%`** | **`250.0h`** | **`100.0%`** | **`0.0h`** | **Chênh lệch max–min = `35.5h`** |
 
 ### 2.2. Phân bổ giờ công theo 6 Giai đoạn (Milestones)
 
 | Milestone (WBS Cấp 2) | Khung thời gian (`Roadmap`) | Anh Thư (`PM`) | Vũ Thị Ánh (`BA`) | Quang Huy (`Dev`) | Gia Huy (`QA`) | Tổng giai đoạn |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| `GĐ1 – Quản lý dự án` (`#8`–`#11`) | `02/11/2026 – 10/01/2027` | `42.5h` | `0.0h` | `0.0h` | `0.0h` | **`42.5h`** |
-| `GĐ2 – Nghiên cứu & phân tích YC` (`#12`–`#15`) | `09/11 – 21/11/2026` | `0.0h` | `39.0h` | `0.0h` | `0.0h` | **`39.0h`** |
-| `GĐ3 – Thiết kế` (`#16`–`#18`) | `20/11 – 13/12/2026` | `0.0h` | `11.5h` | `19.0h` | `0.0h` | **`30.5h`** |
-| `GĐ4 – Xây dựng prototype` (`#1`–`#3`) | `10/12/2026 – 03/01/2027` | `0.0h` | `0.0h` | **`67.0h`** | `13.0h` | **`80.0h`** |
+| `GĐ1 – Quản lý dự án` (`#8`–`#11`) | `02/11/2026 – 11/01/2027` | `34.0h` | `0.0h` | `0.0h` | `8.5h` | **`42.5h`** |
+| `GĐ2 – Nghiên cứu & phân tích YC` (`#12`–`#15`) | `09/11 – 24/11/2026` | `0.0h` | `39.0h` | `0.0h` | `0.0h` | **`39.0h`** |
+| `GĐ3 – Thiết kế` (`#16`–`#18`) | `24/11 – 09/12/2026` | `0.0h` | `11.5h` | `19.0h` | `0.0h` | **`30.5h`** |
+| `GĐ4 – Xây dựng prototype` (`#1`–`#3`) | `08/12/2026 – 02/01/2027` | `0.0h` | `0.0h` | **`67.0h`** | `13.5h` | **`80.5h`** |
 | `GĐ5 – Kiểm thử & đánh giá` (`#4`, `#5`) | `02/01 – 09/01/2027` | `0.0h` | `0.0h` | `0.0h` | `28.5h` | **`28.5h`** |
 | `GĐ6 – Báo cáo & bàn giao` (`#6`, `#7`) | `04/01 – 12/01/2027` | `29.0h` | `0.0h` | `0.0h` | `0.0h` | **`29.0h`** |
-| **Tổng theo thành viên** | **`02/11/2026 – 12/01/2027`** | **`71.5h`** | **`50.5h`** | **`86.0h`** | **`41.5h`** | **`249.5h`** |
+| **Tổng theo thành viên** | **`02/11/2026 – 12/01/2027`** | **`63.0h`** | **`50.5h`** | **`86.0h`** | **`50.5h`** | **`250.0h`** |
 
 ### 2.3. Nhận xét và phát hiện bất hợp lý cần điều chỉnh
 
-1. **Số lượng Issue không tỷ lệ thuận với khối lượng công việc thực tế:**
-   - **Nguyễn Quang Huy** chỉ đứng tên **4/18 Issue (`22.2%`)** nhưng chịu tổng tải danh nghĩa lớn nhất nhóm (**`86.0h` – `34.5%`**), riêng tại `GĐ4` hai gói lõi `#1` (`36.5h`) và `#2` (`30.5h`) tổng lên tới **`67.0h`** (vượt khả năng xử lý đơn lẻ trong 2 tuần cao điểm `14/12–27/12/2026`). Nếu tính đầy đủ cả phần đồng thực hiện RACI trước cân bằng (`107.0h / 90.0h`), Quang Huy quá tải **`118.9%`**.
-2. **Độ lệch tải danh nghĩa vs. vai trò đồng thực hiện (`R`) trong RACI:**
-   - Các gói có nhiều người cùng thực hiện (`#10` họp nhóm `21.0h`, `#6` báo cáo `17.5h`, `#7` slide `11.5h`, `#2` UI `30.5h`, `#5` sửa lỗi & thử nghiệm `16.0h`) nếu chỉ cộng dồn vào người đứng tên chính sẽ làm sai lệch hoàn toàn bức tranh tải giữa `PM` (`71.5h`), `BA` (`50.5h`) và `QA` (`41.5h`).
-3. **Sai lệch `Assignees` thực tế trên GitHub Project cần đồng bộ (đối chiếu tệp `02`):**
-   - Issue `#17` (`3.1.2 – Thiết kế CSDL`): trên GitHub đang gán `vungocanhs0701-debug` → cần cập nhật lại thành `HuyNguyen282` cho khớp vai trò `A/R`.
-   - Issue `#18` (`3.2.1 – Thiết kế Wireframe và UI`): trên GitHub đang gán `HuyNguyen282` → cần cập nhật lại thành `vungocanhs0701-debug` cho khớp vai trò `A/R`.
-   - Các gói đồng thực hiện sau cân bằng tải (`#8`–`#12`, `#14`, `#15`, `#1`–`#3`, `#5`–`#7`): cần gán đủ đồng `Assignees` theo bảng cân bằng Task 03.
+1. **Tải dồn quá nặng vào Dev chính (`86.0h` theo Issue / `107.0h` trước cân bằng):**
+   - **Nguyễn Quang Huy** chỉ đứng tên **4/18 Issue (`22.2%`)** nhưng chịu tới **`86.0h` (`34.4%`)**, riêng GĐ4 là **`67.0h` (`#1` và `#2`)**. Nếu tính theo phân công ban đầu chưa san tải (`107.0h / 72.0h` khả dụng = `148.6%`), Quang Huy quá tải nặng; trong khi **Anh Thư (`34.5h`)** và **Gia Huy (`45.5h`)** vẫn còn dư quỹ giờ.
+2. **Chưa cân bằng đều 4 thành viên (`62.5h / người`):**
+   - Nếu không hạch toán đầy đủ các gói đồng thực hiện và san sẻ các phần việc phù hợp kỹ năng (`Auth/CRUD BE`, `Bootstrap FE`, `dữ liệu khảo sát`, `Test Case`, `viết chương QA trong báo cáo`), tải giữa người làm nhiều nhất và ít nhất chênh lệch rất lớn.
+3. **Sai lệch `Assignees` và mốc ngày thực tế trên GitHub Project cần đồng bộ:**
+   - Phải sửa đúng thứ tự phụ thuộc trên `View 3` (Roadmap): `#1, #2` xong `25–27/12` $\rightarrow$ `#3` (`27/12–02/01`) $\rightarrow$ `#4` (`02/01–06/01`) $\rightarrow$ `#5` (`06/01–09/01`) $\rightarrow$ `#6` (`04/01–10/01`) $\rightarrow$ `#7` (`10/01–12/01`), đồng bộ `Assignees` cho `#17` (`HuyNguyen282`), `#18` (`vungocanhs0701-debug`) và các gói đồng thực hiện.
 
-### 2.4. Phương án cân bằng tải đồng bộ với Task 03 (Resource Leveling & Smoothing)
+### 2.4. Phương án phân công cân bằng đều 100% (`62.5h / thành viên` — đồng bộ Task 03)
 
-Áp dụng đồng bộ 100% phương án phân bổ chi tiết tại Mục 1.3 & Mục 4 của tệp `03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md` (trên tổng quỹ khả dụng `290.0h` trong khung `02/11/2026 – 12/01/2027`):
+Để đảm bảo **mỗi thành viên thực hiện bằng nhau chính xác `62.5 giờ` (`25.0%` tổng dự án)** mà vẫn bám sát vai trò chuyên môn và Skill Matrix:
 
-1. **Giải tỏa nút thắt cổ chai ở `GĐ4` (`#1`, `#2`, `#3`):**
-   - **Gói `#1` (`4.1.1`, `36.5h`):** Quang Huy giữ **`29.5h`** (thuật toán chống trùng lịch & tích hợp LLM API); Anh Thư (`3/5` BE) nhận **`7.0h`** phần API Auth/CRUD cơ bản.
-   - **Gói `#2` (`4.2.1`, `30.5h`):** Quang Huy giữ **`12.0h`** (state lịch tuần & nối API); Anh Thư (`10.0h`) và Vũ Ánh (`5.5h`) dựng các màn hình/component React + Bootstrap 5 theo Wireframe `#18`; Gia Huy (`3.0h`) kiểm tra form validation.
-   - **Gói `#3` (`4.3.1`, `13.0h`):** Gia Huy chủ trì deploy & smoke test (`6.5h`), Quang Huy (`4.5h`), Anh Thư (`2.0h`).
-2. **Hạch toán đúng phần đồng thực hiện tại các gói dùng chung & kiểm thử (`#10`, `#11`, `#12`, `#14`, `#5`, `#6`, `#7`):**
-   - **Họp định kỳ `#10` (`21.0h`):** Anh Thư `6.0h`, Vũ Ánh `5.0h`, Gia Huy `5.0h`, Quang Huy `5.0h`.
-   - **Sửa lỗi & thử nghiệm 15–20 SV `#5` (`16.0h`):** Gia Huy `6.5h`, Quang Huy `6.5h` *(giữ đủ tải fix bug thực tế)*, Anh Thư `2.0h`, Vũ Ánh `1.0h`.
-   - **Báo cáo `#6` (`17.5h`) & Slide `#7` (`11.5h`):** Anh Thư (`11.5h + 4.0h`), Vũ Ánh (`6.0h + 2.5h`), Gia Huy (`2.5h`), Quang Huy (`2.5h`).
+1. **San tải GĐ3 & GĐ4 (giải tỏa nút thắt cho Quang Huy từ `107.0h` về `62.5h`):**
+   - **`3.1.2` (`8.5h`):** Quang Huy thiết kế ERD (`6.5h`), Gia Huy hỗ trợ viết dữ liệu mẫu & kiểm tra script SQL (`2.0h`).
+   - **`3.2.1` (`11.5h`):** Vũ Ánh chủ trì Wireframe (`9.0h`), Anh Thư hỗ trợ rà soát luồng & hoàn thiện màn hình phụ (`2.5h`).
+   - **`4.1.1` (`36.5h`):** Quang Huy code lõi thuật toán lập lịch & LLM API (`22.0h`), Anh Thư (`3/5` BE) code API Auth/CRUD (`10.0h`), Gia Huy test API bằng Postman & unit check (`4.5h`).
+   - **`4.2.1` (`30.5h`):** Anh Thư (`10.5h`) & Vũ Ánh (`8.5h`) dựng các trang Bootstrap 5/React, Quang Huy nối state & AI UI (`7.0h`), Gia Huy kiểm tra form validation (`4.5h`).
+   - **`4.3.1` (`13.5h`):** Gia Huy chủ trì deploy Render/Vercel & smoke test (`9.0h`), Quang Huy (`3.0h`), Anh Thư (`1.5h`).
+2. **Phân bổ hợp lý GĐ1, GĐ2, GĐ5 & GĐ6:**
+   - **Họp nhóm `#10` (`21.0h`):** Anh Thư `6.0h` *(chủ trì & biên bản)*, Vũ Ánh `5.0h`, Gia Huy `5.0h`, Quang Huy `5.0h`.
+   - **Báo cáo tiến độ & CR `#11` (`8.5h`):** Gia Huy `7.0h`, Anh Thư `1.5h`.
+   - **Nghiên cứu & Khảo sát (`#12–#15`):** Vũ Ánh dẫn chính (`8.0h + 6.5h + 3.5h + 9.5h`), Anh Thư hỗ trợ (`3.5h + 2.0h + 2.0h`), Gia Huy hỗ trợ làm sạch 50–100 phiếu khảo sát (`4.0h`).
+   - **Kiểm thử `#4` (`12.5h`) & Bugfix/Thử nghiệm `#5` (`16.0h`):** Gia Huy (`9.5h + 8.5h`), Vũ Ánh (`3.0h` lập Test Case từ SRS + `1.5h` cập nhật SRS), Quang Huy (`4.0h` fix bug lõi), Anh Thư (`2.0h` tổng hợp số liệu 15–20 SV).
+   - **Báo cáo `#6` (`17.5h`) & Slide `#7` (`11.5h`):** Anh Thư (`8.5h + 3.5h`), Vũ Ánh (`3.5h + 2.5h`), Gia Huy (`5.5h` viết chương Kiểm thử/Rủi ro + `3.0h` slide), Quang Huy (`2.5h` slide & demo kỹ thuật).
 
-| Thành viên (`GitHub`) | Quỹ khả dụng (`Tệp 01`) | Tải theo Issue đứng tên (`h`) | Tải thực tế sau cân bằng Task 03 (`h`) | `Utilization (%)` | Trạng thái |
-| :--- | :---: | :---: | :---: | :---: | :--- |
-| **Hoàng Thị Anh Thư** (`hoanganhthu06`) | `72.0h` | `71.5h` | **`62.5h`** | **`86.8%`** | Hợp lý (`<= 90%`) |
-| **Vũ Thị Ánh** (`vungocanhs0701-debug`) | `72.0h` | `50.5h` | **`61.5h`** | **`85.4%`** | Tối ưu (`~85%`) |
-| **Nguyễn Quang Huy** (`HuyNguyen282`) | `90.0h` | `86.0h` | **`81.0h`** | **`90.0%`** | An toàn (`<= 90%`) |
-| **Hoàng Lã Gia Huy** (`GiaHuy912`) | `56.0h` | `41.5h` | **`44.5h`** | **`79.5%`** | Tối ưu (`60%–85%`) |
-| **Tổng cộng** | **`290.0h`** | **`249.5h`** | **`249.5h`** | **`TB: 86.0%` \| `Max–Min: 10.5%`** | **Đạt chuẩn (`<= 20%`, 0 quá tải)** |
+| Thành viên (`GitHub`) | Quỹ khả dụng (`Tệp 01`) | Tải trước cân bằng (`h`) | Tải sau cân bằng (`h`) | Tỷ trọng công việc | `Utilization (%)` | Trạng thái |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| **Hoàng Thị Anh Thư** (`hoanganhthu06`) | `72.0h` | `34.5h` | **`62.5h`** | **`25.0%`** | **`86.8%`** | Cân bằng tối ưu |
+| **Vũ Thị Ánh** (`vungocanhs0701-debug`) | `72.0h` | `63.0h` | **`62.5h`** | **`25.0%`** | **`86.8%`** | Cân bằng tối ưu |
+| **Nguyễn Quang Huy** (`HuyNguyen282`) | `72.0h` | `107.0h` | **`62.5h`** | **`25.0%`** | **`86.8%`** | Cân bằng tối ưu |
+| **Hoàng Lã Gia Huy** (`GiaHuy912`) | `73.0h` | `45.5h` | **`62.5h`** | **`25.0%`** | **`85.6%`** | Cân bằng tối ưu |
+| **Tổng cộng** | **`289.0h`** | **`250.0h`** | **`250.0h`** | **`100.0%`** | **`TB: 86.5%` \| `Max–Min: 1.2%`** | **4/4 làm bằng nhau (`62.5h`)** |
 
 > **Nguyên tắc áp dụng:** Không tự ý sửa `Assignees` trên GitHub Project khi chưa được nhóm trưởng và các thành viên thống nhất; sau khi chốt phương án, nhóm cập nhật đồng bộ `Assignees`, `Estimate` trên `View 2` (Table) và đối chiếu lại bảng ánh xạ ở tệp `02`.
 
@@ -164,8 +166,8 @@ Quy trình mô phỏng áp dụng đúng **Quy trình 5 bước xử lý Change 
 | Chiều tác động | Đánh giá chi tiết | Mức độ |
 | :--- | :--- | :---: |
 | **1. Phạm vi (Scope / WBS)** | Phát sinh thêm nghiệp vụ cấu hình mẫu email, tác vụ lập lịch định kỳ (cron/scheduler) và cài đặt bật/tắt thông báo; chưa có gói công việc trong 18 gói WBS V1.0. | **Cao** |
-| **2. Tiến độ (`Roadmap`)** | Cần bổ sung ước tính **`+12.0h` đến `+16.0h`** (`1.5–2.0` ngày công), trực tiếp kéo dài `GĐ4` (`10/12/2026 – 03/01/2027`) và đe dọa mốc tích hợp `#3`, kiểm thử `#4`–`#5` và bàn giao `#6`–`#7` (`12/01/2027`). | **Cao** |
-| **3. Nhân lực / Nỗ lực** | Dồn thêm tải lên `HuyNguyen282` (đang cao nhất nhóm với `81.0h` / `90.0h` khả dụng = `90.0%`) và tăng khối lượng kiểm thử cho `GiaHuy912`, đẩy tổng nỗ lực toàn dự án từ `249.5h` lên khoảng `261.5h – 265.5h` (thu hẹp phần đệm dự phòng). | **Cao** |
+| **2. Tiến độ (`Roadmap`)** | Cần bổ sung ước tính **`+12.0h` đến `+16.0h`** (`1.5–2.0` ngày công), trực tiếp kéo dài `GĐ4` (`08/12/2026 – 02/01/2027`) và đe dọa mốc tích hợp `#3`, kiểm thử `#4`–`#5` và bàn giao `#6`–`#7` (`12/01/2027`). | **Cao** |
+| **3. Nhân lực / Nỗ lực** | Dồn thêm tải lên `HuyNguyen282` (đang đạt `62.5h` / `72.0h` = `86.8%`, sát ngưỡng `90%`) và tăng khối lượng kiểm thử cho `GiaHuy912` (`85.6%`), đẩy tổng nỗ lực toàn dự án từ `250.0h` lên khoảng `262.0h – 266.0h` (thu hẹp phần đệm dự phòng). | **Cao** |
 | **4. Kỹ thuật & Rủi ro** | Phụ thuộc dịch vụ SMTP / Email API bên thứ ba (giới hạn quota gửi miễn phí, rơi vào hộp thư rác Spam, quản lý secret/token), tăng nguy cơ lỗi tích hợp khi demo bản mẫu. | **Trung bình – Cao** |
 
 ### 4.3. Phương án xử lý đề xuất & Thao tác trên GitHub
@@ -196,7 +198,7 @@ Quy trình thao tác chuẩn trên kho [hoanganhthu06/project-qldacnttt/issues](
 Nhóm thống nhất chưa đưa chức năng gửi email nhắc lịch học vào phạm vi V1.0 (MVP).
 Lý do:
 1. Yêu cầu thuộc nhóm Should-Have (V1.1), ngoài 6 tính năng Must-Have đã khóa Baseline.
-2. Phát sinh ước tính +12h đến +16h công, làm quá tải `HuyNguyen282` (đã đạt `90.0%` công suất) và tăng rủi ro trễ mốc bàn giao 12/01/2027.
+2. Phát sinh ước tính +12h đến +16h công, đẩy `HuyNguyen282` & `GiaHuy912` vượt ngưỡng an toàn và tăng rủi ro trễ mốc bàn giao 12/01/2027.
 3. Phụ thuộc dịch vụ SMTP/Email API bên ngoài, phát sinh rủi ro cấu hình khi demo prototype.
 => Đóng Issue theo trạng thái "Close as not planned", gắn nhãn `out-of-scope` và lưu vào backlog cho phiên bản V1.1.
 ```
@@ -205,15 +207,15 @@ Lý do:
 
 ## 5. Tổng kết
 
-- Nhóm `nhom10-66httt1` đã ánh xạ đầy đủ **18/18 gói công việc WBS Cấp 3** sang **18 GitHub Issues (`#1`–`#18`)** trên 06 Milestones, với tổng nỗ lực chuẩn hóa **`249.5h`** (khớp 100% giữa tệp `01`, tệp `02` và hồ sơ ước lượng PERT Task 03).
-- Phân tích cân bằng tải chỉ ra điểm quan trọng: nếu chỉ tính người đứng tên chính trên Issue, tải danh nghĩa lệch lớn (`86.0h / 71.5h / 50.5h / 41.5h`) và bỏ sót phần phối hợp RACI; nếu tính theo phân công ban đầu, **Nguyễn Quang Huy** bị quá tải (`107.0h / 90.0h = 118.9%`). Sau khi áp dụng phương án cân bằng tải đồng bộ với Task 03, tải 4 thành viên được đưa về **`62.5h` (`86.8%`) / `61.5h` (`85.4%`) / `44.5h` (`79.5%`) / `81.0h` (`90.0%`)** (`Max–Min = 10.5%`, 0/4 quá tải).
-- Để hoàn tất hồ sơ nghiệm thu Task 02, nhóm cần cập nhật các thao tác thực tế trên giao diện web GitHub (`Estimate = 249.5h`, `Assignees`, `Start/Target Date`, trạng thái `#6`/`#7`, 02 Issue mẫu kèm SHA, Issue `CR-01`) và chụp lại ảnh minh chứng.
+- Nhóm `nhom10-66httt1` đã ánh xạ đầy đủ **18/18 gói công việc WBS Cấp 3** sang **18 GitHub Issues (`#1`–`#18`)** trên 06 Milestones, với tổng nỗ lực chuẩn hóa **`250.0h`** (khớp 100% giữa tệp `01`, tệp `02` và hồ sơ ước lượng PERT Task 03).
+- Phân tích cân bằng tải chỉ ra điểm bất hợp lý ban đầu: tải theo Issue đứng tên lệch `50.5h – 86.0h`, còn theo phân công sơ bộ thì **Nguyễn Quang Huy** bị quá tải (`107.0h / 72.0h = 148.6%`). Sau khi áp dụng phương án cân bằng tải mới đồng bộ với Task 03, **4/4 thành viên làm bằng nhau chính xác `62.5h` (`25.0%`/người)** với mức sử dụng **`85.6% – 86.8%`** (`Max–Min = 1.2%`, 0/4 quá tải).
+- Để hoàn tất hồ sơ nghiệm thu Task 02, nhóm cần cập nhật các thao tác thực tế trên giao diện web GitHub (`Estimate = 250.0h`, `Assignees`, `Start/Target Date`, trạng thái `#6`/`#7`, 02 Issue mẫu kèm SHA, Issue `CR-01`) và chụp lại ảnh minh chứng.
 
 ---
 
 ## 6. Checklist rà soát trước khi nộp
 
-- [x] Đã đối chiếu đủ 18/18 Issues (`#1`–`#18`) với tổng `Estimate` = `249.5h` khớp tệp `01`, tệp `02` và Task 03.
+- [x] Đã đối chiếu đủ 18/18 Issues (`#1`–`#18`) với tổng `Estimate` = `250.0h` (`62.5h`/người) khớp tệp `01`, tệp `02` và Task 03.
 - [x] Đã có đủ `Start Date` và `Target Date` (`02/11/2026 – 12/01/2027`) theo `View 3` (Roadmap).
 - [x] Đã phân tích cân bằng tải theo cả số lượng Issue, giờ công `Estimate`, phân bổ theo 6 Milestones và ma trận RACI.
 - [ ] Đồng bộ `Assignees` trên GitHub Project cho `#17` (`HuyNguyen282`), `#18` (`vungocanhs0701-debug`) và các gói đồng thực hiện sau khi nhóm chốt phương án cân bằng tải.

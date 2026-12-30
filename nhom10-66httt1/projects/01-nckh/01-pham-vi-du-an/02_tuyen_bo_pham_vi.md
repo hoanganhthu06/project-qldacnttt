@@ -1,11 +1,11 @@
 # TUYÊN BỐ PHẠM VI DỰ ÁN (PROJECT SCOPE STATEMENT)
 
 - **Đề tài NCKH:** Xây dựng ứng dụng hỗ trợ lập kế hoạch học tập cá nhân hóa cho sinh viên bằng AI
-- **Nhóm thực hiện:** `nhom10-66httt1`
-- **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (`66HTTT1`)
+- **Nhóm thực hiện:** `nhom10-66httt1` — **Lớp học phần:** `66HTTT1` (Quản Lý Dự Án Công Nghệ Thông Tin)
 - **Giảng viên hướng dẫn:** Đỗ Oanh Cường
-- **Người biên soạn:** Vũ Thị Ánh (Thành viên — BA)
-- **Tài liệu liên quan:** `03_wbs_phan_ra_cong_viec.md`, `04_raci_va_kiem_soat_pham_vi.md`
+- **Người biên soạn:** Vũ Thị Ánh (MSV: `2451160748` — Thành viên / BA)
+- **Phiên bản phạm vi áp dụng:** V1.0 (MVP – 6 hạng mục Must-Have)
+- **Tài liệu liên kết:** `01_tong_quan_va_muc_tieu.md`, `03_wbs_phan_ra_cong_viec.md`, `04_raci_va_kiem_soat_pham_vi.md`
 
 ---
 
@@ -36,7 +36,7 @@ Mỗi sản phẩm bàn giao dưới đây được ánh xạ trực tiếp vớ
 | :--- | :--- | :--- | :--- | :--- |
 | **D3.1** | `3.1.1`, `3.1.2` | Tài liệu thiết kế kiến trúc hệ thống & CSDL | Sơ đồ kiến trúc tổng thể (Frontend – Backend – AI Service – Database), sơ đồ ERD và script khởi tạo cơ sở dữ liệu. | - Thể hiện rõ luồng dữ liệu giữa các thành phần.<br>- Sơ đồ ERD đạt chuẩn tối thiểu 3NF cho các thực thể cốt lõi (Sinh viên, Môn học, Nhiệm vụ/Lịch học, Kế hoạch AI, Nhật ký tiến độ); script CSDL chạy tạo bảng không lỗi. |
 | **D3.2** | `3.2.1` | Bộ thiết kế Wireframe / UI Prototype | Thiết kế giao diện cho các màn hình chính (Đăng nhập, Hồ sơ học tập, Tạo kế hoạch AI, Lịch học tuần/ngày, Theo dõi tiến độ). | - Bao phủ 100% các luồng người dùng cốt lõi (Core User Flows).<br>- Giao diện nhất quán, dễ thao tác và được nhóm duyệt trước khi lập trình. |
-| **D4.1** | `4.1.1`, `4.2.1`, `4.3.1` | Sản phẩm mẫu (Prototype) hoạt động hoàn chỉnh ở mức demo | Ứng dụng Web/Mobile gồm Frontend, Backend API, CSDL và module tích hợp AI sinh/điều chỉnh kế hoạch học tập. | - Cài đặt và chạy thành công ở môi trường demo (local hoặc cloud thử nghiệm).<br>- Thực hiện trọn vẹn luồng chính: nhập thông tin học tập -> AI sinh lịch học hợp lý không trùng lịch cố định -> lưu và cập nhật trạng thái hoàn thành -> AI điều chỉnh lại lịch khi có thay đổi.<br>- Không xảy ra lỗi nghiêm trọng (crash/blocking bug) trên các luồng chính. |
+| **D4.1** | `4.1.1`, `4.2.1`, `4.3.1` | Sản phẩm mẫu (Prototype) hoạt động hoàn chỉnh ở mức demo | Ứng dụng **Web** gồm Frontend, Backend API, CSDL và module tích hợp AI đề xuất, phân bổ kế hoạch học tập V1.0 (6 tính năng Must-Have). | - Cài đặt và chạy thành công ở môi trường demo (local hoặc cloud thử nghiệm).<br>- Thực hiện trọn vẹn luồng chính: nhập thông tin học tập $\rightarrow$ AI sinh lịch học hợp lý không trùng lịch cố định $\rightarrow$ chỉnh sửa/lưu và cập nhật trạng thái hoàn thành.<br>- Không xảy ra lỗi nghiêm trọng (crash/blocking bug) trên các luồng chính. |
 | **D5.1** | `5.1.1`, `5.2.1` | Bộ kịch bản kiểm thử & Báo cáo đánh giá kết quả | Danh sách Test Case, kết quả chạy kiểm thử, danh sách lỗi đã khắc phục và đánh giá mức độ hài lòng/hiệu quả của sản phẩm mẫu. | - Đạt tỷ lệ kiểm thử thành công (Pass Rate) ≥ 90% đối với các ca kiểm thử chức năng cốt lõi.<br>- 100% lỗi mức độ nghiêm trọng cao (Critical/High) được xử lý trước khi chốt bản demo.<br>- Có số liệu đánh giá thử nghiệm từ nhóm người dùng mẫu. |
 
 ### 2.3. Nhóm sản phẩm Báo cáo tổng kết & Bảo vệ
@@ -50,23 +50,21 @@ Mỗi sản phẩm bàn giao dưới đây được ánh xạ trực tiếp vớ
 
 ## 3. Phân Định Phạm Vi: Trong Phạm Vi (In-Scope) Và Ngoài Phạm Vi (Out-of-Scope)
 
-### 3.1. Trong phạm vi dự án (In-Scope)
+### 3.1. Trong phạm vi dự án (In-Scope — Phiên bản V1.0 MVP)
 
-Các hạng mục công việc và tính năng sau đây **nằm trong cam kết thực hiện** của dự án:
+Các hạng mục công việc và tính năng sau đây **nằm trong cam kết thực hiện** của dự án (khớp 06 hạng mục **Must-Have** tại bảng MoSCoW ở tệp `04_raci_va_kiem_soat_pham_vi.md`):
 
 1. **Quản lý hồ sơ & ngữ cảnh học tập của sinh viên:**
-   - Đăng ký, đăng nhập tài khoản sinh viên cơ bản.
-   - Khai báo danh sách môn học trong kỳ, lịch học cố định trên trường, hạn nộp bài tập/lịch thi, quỹ thời gian học mong muốn mỗi ngày và mức độ ưu tiên từng môn.
+   - *(Must-Have 1)* Đăng ký, đăng nhập và quản lý tài khoản/hồ sơ sinh viên cơ bản.
+   - *(Must-Have 2)* Khai báo danh sách môn học trong kỳ, lịch học cố định trên trường và quỹ thời gian rảnh trong tuần.
+   - *(Must-Have 3)* Thiết lập mục tiêu học tập, hạn nộp bài tập/lịch thi (deadline) và mức độ ưu tiên từng môn.
 2. **Lập kế hoạch học tập cá nhân hóa bằng AI:**
-   - Tích hợp mô hình ngôn ngữ lớn (LLM API hoặc thuật toán lập lịch kết hợp AI) để phân tích dữ liệu đầu vào và đề xuất thời khóa biểu tự học theo ngày/tuần.
-   - Cho phép sinh viên tùy chỉnh (kéo/sửa/xóa) các khối thời gian do AI gợi ý.
-   - Tự động tái lập lịch (re-scheduling) cho các buổi học bị bỏ lỡ hoặc khi sinh viên thêm deadline đột xuất.
-3. **Theo dõi tiến độ & nhắc nhở học tập:**
-   - Đánh dấu hoàn thành/chưa hoàn thành từng phiên học hoặc đầu việc.
-   - Thống kê trực quan tỷ lệ hoàn thành kế hoạch theo tuần/môn học trên Dashboard đơn giản.
-   - Gửi thông báo nhắc nhở trong ứng dụng (in-app notification) hoặc qua email đơn giản ở mức demo.
+   - *(Must-Have 4)* Tích hợp mô hình ngôn ngữ lớn (LLM API kết hợp ràng buộc nghiệp vụ) để phân tích dữ liệu đầu vào và đề xuất thời khóa biểu tự học theo ngày/tuần.
+   - *(Must-Have 5)* Tự động phân bổ các phiên học vào khung giờ rảnh không trùng lịch cố định, đồng thời cho phép sinh viên chỉnh sửa thủ công (sửa/xóa) khối giờ gợi ý trên giao diện.
+3. **Theo dõi tiến độ & hiển thị trực quan:**
+   - *(Must-Have 6)* Đánh dấu hoàn thành/chưa hoàn thành từng phiên học hoặc nhiệm vụ, hiển thị tỷ lệ hoàn thành và nhắc việc sắp tới hạn ngay trên Dashboard trong ứng dụng *(tự động tái lập lịch nâng cao & gửi nhắc nhở qua email thuộc nhóm Should-Have cho phiên bản V1.1)*.
 4. **Nghiên cứu khoa học & hồ sơ quản lý dự án:**
-   - Khảo sát nhu cầu sinh viên, tổng quan tài liệu, thiết kế hệ thống/UI, kiểm thử sản phẩm mẫu và hoàn thiện báo cáo + slide bảo vệ NCKH.
+   - Khảo sát nhu cầu sinh viên (≥ 30 phản hồi hợp lệ), tổng quan tài liệu, thiết kế hệ thống/UI, kiểm thử sản phẩm mẫu và hoàn thiện báo cáo + slide bảo vệ NCKH.
 
 ### 3.2. Ngoài phạm vi dự án (Out-of-Scope)
 
